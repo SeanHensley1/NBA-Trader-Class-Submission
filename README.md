@@ -114,6 +114,21 @@ A separate optional auth check uses the Kalshi-specific requirements file.
 Live discovery, mapping and probabilities depend on schedule, account access,
 and data freshness. Unset `NBA_CONFIG` to return to the demo database.
 
+### Optional Live Demo Using a Private Historical Database
+
+GitHub/demo mode works without a private database and continues to use the
+configured local bootstrap/demo database. For an optional live demonstration,
+put a local-only `NBA_TRADER_DB_PATH=/path/to/private/nba_trader.db` line in
+the ignored `.env`. The scanner and MCP chat read historical player games from
+that database in read-only mode; current context, predictions, and standalone
+scan snapshots remain in the class repository's local database (or the chat's
+temporary database copy). The private database is never copied into this repo,
+and its absolute path is not part of the tracked configuration.
+
+To disable live-history mode, remove or comment out the line in `.env` and
+unset `NBA_TRADER_DB_PATH` from the shell if it was exported. The local
+bootstrap/demo workflow and tests then use only the class repository database.
+
 ## Tests and repository map
 
 ```sh

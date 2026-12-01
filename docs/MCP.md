@@ -62,6 +62,13 @@ placement, cancellations and money movement are absent from the MCP interface.
 Stdio and model-only tools require no public service. Kalshi and NBA refreshes
 require their usual connectivity and can take several minutes.
 
+Chat tool arguments use the advertised defaults when optional fields are
+omitted. Side and ranking enums are case-insensitive; blank optional filters
+are treated as unset. Edge and probability filters accept fractions (`0.10`),
+percentage numbers (`10`), or percent strings (`"10%"`). Invalid chat
+arguments return the expected schema to the model for one correction attempt;
+invalid direct MCP calls return a field-specific validation error.
+
 ## Test
 
 ```sh

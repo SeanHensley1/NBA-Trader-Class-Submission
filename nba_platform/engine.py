@@ -217,7 +217,10 @@ class QueryEngine:
                             limit=self.config['recommendations']['disagreement_threshold']
                             if limit is not None and abs(direct-projection)>limit:risks.append('MODEL_DISAGREEMENT')
                 except Exception as exc:
-                    risks.append('MODEL_OR_FEATURE_ERROR');context['model_error']=f'{type(exc).__name__}: {exc}'
+                    risk = ('INSUFFICIENT_HISTORICAL_DATA'
+                            if isinstance(exc, ValueError) and str(exc).startswith('INSUFFICIENT_HISTORY:')
+                            else 'MODEL_OR_FEATURE_ERROR')
+                    risks.append(risk);context['model_error']=f'{type(exc).__name__}: {exc}'
                     probs=None;projection=None;status='NOT_READY'
         if game is not None and not pregame(game):
             risks.append('GAME_NO_LONGER_PREGAME');probs=None;projection=None;status='NOT_READY'

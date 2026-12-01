@@ -11,7 +11,7 @@ from mcp.server import Server
 from mcp.server.stdio import stdio_server
 
 from trader_chat_tools import MarketUnavailable, TraderTools
-from trader_tool_contracts import TOOLS, TOOL_PROPERTIES, decode_arguments
+from trader_tool_contracts import TOOLS, TOOL_PROPERTIES, ToolArgumentError, decode_arguments
 
 MARKET_UNAVAILABLE = 'Kalshi market data could not be refreshed.'
 
@@ -51,9 +51,9 @@ def create_server(tools=None):
         if name not in TOOL_PROPERTIES:
             return failure('Unsupported tool call.')
         try:
-            args = decode_arguments(TOOL_PROPERTIES[name], json.dumps({**defaults[name], **arguments}))
-        except (TypeError, ValueError):
-            return failure('Malformed tool arguments.')
+            args = decode_arguments(TOOL_PROPERTIES[name], arguments, defaults=defaults[name])
+        except ToolArgumentError as exc:
+            return failure(f'Malformed tool arguments: {exc}')
         async with lock:
             try:
                 result = await anyio.to_thread.run_sync(run_tool, tools, name, args)

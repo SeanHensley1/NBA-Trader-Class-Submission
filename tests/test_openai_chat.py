@@ -84,6 +84,91 @@ class ChatTests(unittest.TestCase):
         self.assertFalse(any(line.startswith('3. ') for line in output.splitlines()))
         self.assertNotIn('never-upload-raw-data', json.dumps(self.payload()))
 
+    def test_strongest_current_disagreements_query(self):
+        question = 'Give me the strongest current model-vs-market disagreements and explain why.'
+        arguments = {
+            'limit': 6, 'prop_type': None, 'side': 'either', 'minimum_raw_edge': None,
+            'minimum_model_probability': None, 'include_model_pass': True,
+            'include_market_pass': True, 'ranking': 'raw_disagreement', 'game_window': None,
+        }
+        with patch.object(self.tools, 'get_top_opportunities',
+                          wraps=self.tools.get_top_opportunities) as tool:
+            self.run_chat(question, request('get_top_opportunities', arguments),
+                          reply('The list is ranked by raw disagreement.'))
+        tool.assert_called_once_with(**arguments)
+
+    def test_reproduced_raw_disagreement_arguments_are_normalized(self):
+        expected = {
+            'limit': 6, 'prop_type': None, 'side': 'either', 'minimum_raw_edge': .1,
+            'minimum_model_probability': None, 'include_model_pass': True,
+            'include_market_pass': True, 'ranking': 'raw_disagreement', 'game_window': None,
+        }
+        with patch.object(self.tools, 'get_top_opportunities',
+                          wraps=self.tools.get_top_opportunities) as tool:
+            self.run_chat(
+                'Give me the strongest current model-vs-market disagreements and explain why.',
+                request('get_top_opportunities', {
+                    'limit': 6, 'prop_type': '', 'side': 'either', 'minimum_raw_edge': 10,
+                    'minimum_model_probability': None, 'include_model_pass': True,
+                    'include_market_pass': True, 'ranking': 'raw_disagreement', 'game_window': None,
+                }),
+                reply('The list is ranked by raw disagreement.'),
+            )
+        tool.assert_called_once_with(**expected)
+
+    def test_top_six_today_query_defaults_and_normalizes_enum(self):
+        arguments = {'game_window': 'TODAY'}
+        expected = {
+            'limit': 6, 'prop_type': None, 'side': None, 'minimum_raw_edge': None,
+            'minimum_model_probability': None, 'include_model_pass': False,
+            'include_market_pass': False, 'ranking': None, 'game_window': 'today',
+        }
+        with patch.object(self.tools, 'get_top_opportunities',
+                          wraps=self.tools.get_top_opportunities) as tool:
+            self.run_chat('Give me the top 6 props today.',
+                          request('get_top_opportunities', arguments), reply('Here are the props.'))
+        tool.assert_called_once_with(**expected)
+
+    def test_strongest_no_side_query_normalizes_case(self):
+        expected = {
+            'limit': 6, 'prop_type': None, 'side': 'NO', 'minimum_raw_edge': None,
+            'minimum_model_probability': None, 'include_model_pass': False,
+            'include_market_pass': False, 'ranking': 'raw_disagreement', 'game_window': None,
+        }
+        with patch.object(self.tools, 'get_top_opportunities',
+                          wraps=self.tools.get_top_opportunities) as tool:
+            self.run_chat('Show me the strongest NO-side opportunities.',
+                          request('get_top_opportunities', {
+                              'side': 'no', 'ranking': 'RAW_DISAGREEMENT',
+                          }), reply('The NO sides are ranked by disagreement.'))
+        tool.assert_called_once_with(**expected)
+
+    def test_assists_ten_percent_edge_query_coerces_percent(self):
+        expected = {
+            'limit': 6, 'prop_type': 'assists', 'side': None, 'minimum_raw_edge': .1,
+            'minimum_model_probability': None, 'include_model_pass': False,
+            'include_market_pass': False, 'ranking': None, 'game_window': None,
+        }
+        with patch.object(self.tools, 'get_top_opportunities',
+                          wraps=self.tools.get_top_opportunities) as tool:
+            self.run_chat('Only show assists with at least a 10% raw edge.',
+                          request('get_top_opportunities', {
+                              'prop_type': 'assists', 'minimum_raw_edge': 10,
+                          }), reply('These assists meet the requested edge.'))
+        tool.assert_called_once_with(**expected)
+
+    def test_why_number_one_model_pass_uses_latest_ticker(self):
+        self.chat.last_ranking = {
+            'filters': {'ranking': 'raw_disagreement'},
+            'ranked_tickers': [{'rank': 1, 'ticker': 'HARDEN', 'side': 'NO'}],
+        }
+        self.run_chat('Why is number 1 a MODEL_PASS?',
+                      request('get_opportunity_details', {'ticker': 'HARDEN'}),
+                      reply('The first entry is research-only because of its flags.'))
+        self.assertIn('"rank": 1, "ticker": "HARDEN"',
+                      self.client.responses.create.call_args.kwargs['instructions'])
+        self.assertEqual(self.payload()['result']['ticker'], 'HARDEN')
+
     def test_prop_type_filtering(self):
         self.run_chat('Only show assists.', top(prop_type='assists'), reply('Only assists.'))
         self.assertEqual([item['ticker'] for item in self.payload()['results']], ['HARDEN'])
@@ -247,7 +332,36 @@ class ChatTests(unittest.TestCase):
             with self.subTest(raw=raw):
                 self.run_chat('What about this ticker?',
                                request('get_opportunity_details', raw), reply('Please clarify.'))
-                self.assertEqual(self.payload(), {'error': 'Malformed tool arguments.'})
+                payload = self.payload()
+                self.assertIn('Malformed tool arguments:', payload['error'])
+                self.assertIn('expected_schema', payload)
+        self.scanner.assert_not_called()
+
+    def test_malformed_arguments_get_one_schema_guided_retry(self):
+        self.run_chat(
+            'Show the strongest NO-side opportunities.',
+            request('get_top_opportunities', {'side': 'MAYBE'}),
+            request('get_top_opportunities', {'side': 'NO'}),
+            reply('Here are the valid NO-side results.'),
+        )
+        self.assertEqual(self.client.responses.create.call_count, 3)
+        retry_input = self.client.responses.create.call_args_list[1].kwargs['input']
+        feedback = json.loads([
+            item['output'] for item in retry_input if item.get('type') == 'function_call_output'
+        ][-1])
+        self.assertIn('side must be one of YES, NO, either, or null', feedback['error'])
+        self.assertIn('side', feedback['expected_schema']['properties'])
+        self.assertEqual(feedback['defaults_for_omitted_arguments']['limit'], 6)
+        self.assertEqual(self.payload()['results'][0]['side'], 'NO')
+
+    def test_malformed_arguments_fail_after_only_one_retry(self):
+        output = self.run_chat(
+            'Show the strongest NO-side opportunities.',
+            request('get_top_opportunities', {'side': 'MAYBE'}),
+            request('get_top_opportunities', {'side': 'UNKNOWN'}),
+        )
+        self.assertIn('Malformed tool arguments:', output)
+        self.assertEqual(self.client.responses.create.call_count, 2)
         self.scanner.assert_not_called()
 
     def test_unsupported_tool_and_no_execution_exposure(self):

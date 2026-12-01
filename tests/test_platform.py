@@ -13,6 +13,7 @@ from unittest.mock import patch
 import pandas as pd
 from nba_platform.config import ROOT, load_config, utc_now, today
 from nba_platform.bootstrap import PARITY_DAY, create_database
+from nba_platform.prop_features import load_history
 from nba_platform.storage import connect, initialize, freshness
 from nba_platform.features import FeatureBuilder, load_model, calendar_split, validate_frame
 from nba_platform.data import (discover_games, discover_rosters, update_data, update_injuries, pregame)
@@ -56,6 +57,40 @@ class PlatformTests(unittest.TestCase):
         self.cfg=load_config(); self.cfg.update(database=str(self.db),export_csv=False,request_delay_seconds=0)
         initialize(self.cfg)
         self.model,_=load_model(self.cfg)
+
+    def test_private_history_override_is_opt_in_and_keeps_write_database_local(self):
+        with tempfile.TemporaryDirectory() as directory:
+            history = Path(directory) / 'private-history.sqlite'
+            sqlite3.connect(history).close()
+            portable = load_config()
+            with patch.dict(os.environ, {'NBA_TRADER_DB_PATH': str(history)}):
+                live = load_config(use_private_history=True)
+            self.assertNotIn('historical_database', portable)
+            self.assertEqual(live['database'], portable['database'])
+            self.assertEqual(live['historical_database'], str(history.resolve()))
+            with patch.dict(os.environ, {}, clear=False):
+                os.environ.pop('NBA_TRADER_DB_PATH', None)
+                with patch('nba_platform.config.dotenv_values',
+                           return_value={'NBA_TRADER_DB_PATH': str(history)}):
+                    from_file = load_config(use_private_history=True)
+            self.assertEqual(from_file['historical_database'], str(history.resolve()))
+            with patch.dict(os.environ, {'NBA_TRADER_DB_PATH': ''}):
+                disabled = load_config(use_private_history=True)
+            self.assertNotIn('historical_database', disabled)
+            with patch.dict(os.environ, {'NBA_TRADER_DB_PATH': live['database']}):
+                with self.assertRaisesRegex(ValueError, 'separate'):
+                    load_config(use_private_history=True)
+
+    def test_history_reads_private_source_without_writing_it(self):
+        local = Path(self.temp.name) / 'local-writes.sqlite'
+        config = dict(load_config(), database=str(local), historical_database=str(self.base))
+        create_database(config)
+        history = load_history(config)
+        with connect(self.base, readonly=True) as db:
+            source_rows = db.execute('SELECT COUNT(*) FROM player_game_stats').fetchone()[0]
+            self.assertEqual(len(history), source_rows)
+        with connect(local, readonly=True) as db:
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM player_game_stats').fetchone()[0], 0)
 
     def context(self, future=False):
         r=self.golden_row

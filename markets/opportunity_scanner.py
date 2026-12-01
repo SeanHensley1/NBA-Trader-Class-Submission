@@ -102,7 +102,7 @@ def select_top(records, limit=6, prop=None, minimum_raw_edge=None, minimum_model
 
 
 def scan(config=None, settings=None, client=None, mapper=None, progress=None):
-    config = config or load_config(); settings = settings or load_settings()
+    config = config or load_config(use_private_history=True); settings = settings or load_settings()
     client = client or KalshiClient(settings); mapper = mapper or MarketMapper(config)
     started = utc_now(); records = []; errors = []; examined = 0; nba_count = 0; detected = 0
     all_series = client.series(); series = [s for s in all_series if nba_series(s)]

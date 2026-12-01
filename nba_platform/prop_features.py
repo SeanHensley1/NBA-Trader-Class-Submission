@@ -12,7 +12,8 @@ BASIC=CORE+SUPPORT
 
 
 def load_history(config):
-    with connect(config['database'],readonly=True) as c:
+    database = config.get('historical_database', config['database'])
+    with connect(database,readonly=True) as c:
         frame=pd.read_sql_query('SELECT g.*,'+','.join('a.'+a for a in ADVANCED)+''' FROM player_game_stats g
             LEFT JOIN player_advanced_stats a ON g.player_id=a.player_id AND g.game_id=a.game_id AND a.period=0''',c)
     frame['game_date']=pd.to_datetime(frame.game_date).dt.normalize()

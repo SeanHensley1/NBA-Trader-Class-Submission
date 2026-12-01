@@ -133,4 +133,21 @@ class EngineTests(unittest.TestCase):
         self.assertNotIn('not trained',format_response(out))
         with connect(self.db) as c:self.assertEqual(c.execute('SELECT valid FROM prop_predictions WHERE prediction_id=?',(first['prediction_id'],)).fetchone()[0],0)
 
+    def test_insufficient_history_is_separate_from_feature_errors(self):
+        for error, expected in [
+            (ValueError('INSUFFICIENT_HISTORY: at least 20 prior appearances required'),
+             'INSUFFICIENT_HISTORICAL_DATA'),
+            (ValueError('unexpected feature failure'), 'MODEL_OR_FEATURE_ERROR'),
+        ]:
+            def unavailable(*_args, error=error):
+                raise error
+            result=QueryEngine(self.cfg,offline=True,feature_provider=unavailable).ask('Demo Guard points 20.5')
+            risks=json.loads(result['risks_json'])
+            self.assertEqual(result['model_status'],'NOT_READY')
+            self.assertIsNone(result['over_probability'])
+            self.assertIn(expected,risks)
+            self.assertNotIn(
+                'MODEL_OR_FEATURE_ERROR' if expected=='INSUFFICIENT_HISTORICAL_DATA'
+                else 'INSUFFICIENT_HISTORICAL_DATA',risks)
+
 if __name__=='__main__':unittest.main()

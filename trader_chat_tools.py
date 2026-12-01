@@ -30,6 +30,11 @@ RISK_MEANINGS = {
     'MODEL_NOT_VALIDATED': 'The registered model is below production validation status.',
     'MODEL_NOT_READY': 'The production prop model is unavailable for inference.',
     'MODEL_OR_FEATURE_ERROR': 'The engine could not construct features or run the production model.',
+    'INSUFFICIENT_HISTORICAL_DATA': (
+        'The player and pregame game were mapped, but fewer than 20 prior appearances '
+        'were available for the production features. No model probability was attached; '
+        'this is a local history-coverage limitation, not a Kalshi API or scanner failure.'
+    ),
     'PROBABILITY_ADAPTER_FAILED': 'The production distribution could not be evaluated at this contract threshold.',
     'OFFLINE_CONTEXT_NOT_VERIFIED': 'The engine ran with saved context and did not verify live availability.',
     'NO_UPCOMING_GAME': 'The engine could not verify an upcoming game for the player.',
@@ -110,7 +115,7 @@ class MarketUnavailable(Exception):
 
 class TraderTools:
     def __init__(self, config=None, settings=None, scanner=isolated_scan, clock=None, on_refresh=None):
-        self.config = load_config() if config is None else config
+        self.config = load_config(use_private_history=True) if config is None else config
         self.settings = load_settings() if settings is None else settings
         self.clock = clock or (lambda: datetime.now(timezone.utc))
         self.scanner = scanner

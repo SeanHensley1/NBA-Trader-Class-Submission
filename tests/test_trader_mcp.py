@@ -85,7 +85,7 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
         for name, args in [
             ('get_top_opportunities', {'side': 'INVALID'}),
             ('get_top_opportunities', {'limit': True}),
-            ('get_top_opportunities', {'minimum_raw_edge': 2}),
+            ('get_top_opportunities', {'minimum_raw_edge': 101}),
             ('get_top_opportunities', {'unexpected': 'ignored credential'}),
             ('compare_props', {'tickers': ['HARDEN']}),
             ('analyze_player_prop', {'player': 'Harden'}),
@@ -93,11 +93,19 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
             with self.subTest(name=name, args=args):
                 result = await self.call(name, args)
                 self.assertTrue(result.isError)
-                self.assertEqual(result.structuredContent, {'error': 'Malformed tool arguments.'})
+                self.assertIn('Malformed tool arguments:', result.structuredContent['error'])
 
     async def test_prop_side_and_edge_filtering(self):
         result = await self.call('get_top_opportunities',
                                  {'prop_type': 'pra', 'side': 'NO', 'minimum_raw_edge': .20})
+        self.assertFalse(result.isError)
+        self.assertEqual([(row['ticker'], row['side']) for row in result.structuredContent['results']],
+                         [('CASTLE', 'NO')])
+
+    async def test_omitted_defaults_percentages_and_case_are_normalized(self):
+        result = await self.call('get_top_opportunities', {
+            'limit': '6', 'side': 'no', 'minimum_raw_edge': '10%',
+        })
         self.assertFalse(result.isError)
         self.assertEqual([(row['ticker'], row['side']) for row in result.structuredContent['results']],
                          [('CASTLE', 'NO')])

@@ -3,15 +3,31 @@ import os
 from pathlib import Path
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
+from dotenv import dotenv_values
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def load_config(path=None):
+def load_config(path=None, *, use_private_history=False):
     path = Path(path or os.getenv('NBA_CONFIG', ROOT / 'config.json')).resolve()
     config = json.loads(path.read_text())
     for key in ('database', 'model_path', 'model_directory'):
         config[key] = str((path.parent / config[key]).resolve())
+    if use_private_history:
+        history_path = os.getenv('NBA_TRADER_DB_PATH')
+        if history_path is None:
+            history_path = dotenv_values(ROOT / '.env', interpolate=False).get('NBA_TRADER_DB_PATH')
+        if history_path and history_path.strip():
+            resolved_history = Path(history_path.strip()).expanduser()
+            if not resolved_history.is_absolute():
+                resolved_history = ROOT / resolved_history
+            resolved_history = resolved_history.resolve()
+            local_database = Path(config['database']).resolve()
+            if resolved_history == local_database:
+                raise ValueError('NBA_TRADER_DB_PATH must be separate from the local writable database.')
+            if not resolved_history.is_file():
+                raise FileNotFoundError('NBA_TRADER_DB_PATH must point to an existing database file.')
+            config['historical_database'] = str(resolved_history)
     if config['paper_mode'] is not True or config['live_trading_enabled'] is not False:
         raise ValueError('This release supports PAPER only; live execution is disabled.')
     return config

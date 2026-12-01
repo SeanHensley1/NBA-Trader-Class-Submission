@@ -13,7 +13,10 @@ from openai import DefaultHttpxClient, OpenAI
 
 from nba_platform.rag.index import ProjectKnowledge
 from trader_chat_tools import MarketUnavailable, RISK_MEANINGS, TraderTools
-from trader_tool_contracts import STRING, TOOLS, TOOL_PROPERTIES, decode_arguments, schema
+from trader_tool_contracts import (
+    STRING, TOOLS, TOOL_DEFAULT_ARGUMENTS, TOOL_PROPERTIES, ToolArgumentError,
+    decode_arguments, schema,
+)
 
 DEFAULT_MODEL = 'gpt-4.1-mini'
 UNAVAILABLE = 'OpenAI assistant unavailable. Local NBA Trader tools are still available.'
@@ -48,6 +51,9 @@ For best picks use candidates only, default six, and keep existing policy. When
 asked explicitly for raw disagreements, rank by raw_disagreement and include both
 pass types unless the user restricts them. When candidates are zero, report zero
 and explain coverage; any diagnostic passes must be clearly labeled as research.
+Only apply a minimum raw-edge or model-probability filter when the user explicitly
+asks for one. Express percentage filters as fractions (10% is 0.10); "strongest"
+or "biggest disagreements" means rank by raw_disagreement, not a threshold.
 Use fewer than requested when appropriate. Never promote a pass to fill space.
 For a specific side, use that side's probability, ask, edge and side_status.
 Never describe the displayed side of a pass as a recommendation or a pick.
@@ -169,9 +175,13 @@ class Chat:
             return {'error': 'Unsupported tool call.'}, None
         try:
             properties = KNOWLEDGE_TOOL['parameters']['properties'] if retrieval else TOOL_PROPERTIES[name]
-            args = decode_arguments(properties, raw)
-        except (TypeError, ValueError):
-            return {'error': 'Malformed tool arguments.'}, None
+            defaults = {} if retrieval else TOOL_DEFAULT_ARGUMENTS.get(name, {})
+            args = decode_arguments(properties, raw, defaults=defaults)
+        except ToolArgumentError as exc:
+            return {
+                'error': f'Malformed tool arguments: {exc}',
+                '_argument_validation_error': True,
+            }, None
         try:
             if retrieval:
                 result = self.knowledge.search(self.redact(args['query']))
@@ -202,6 +212,7 @@ class Chat:
         tool_error = None
         has_evidence = False
         market_failed = False
+        argument_retry_used = False
         sources = {}
         knowledge_error = None
         for attempt in range(MAX_REQUESTS_PER_TURN):
@@ -256,6 +267,22 @@ class Chat:
                 return UNAVAILABLE
             call = calls[0]
             result, args = self.dispatch(call.name, call.arguments)
+            argument_error = result.pop('_argument_validation_error', False)
+            if argument_error:
+                if argument_retry_used:
+                    return terminal_text(self.redact(result['error']))
+                argument_retry_used = True
+                tool_definition = (KNOWLEDGE_TOOL if call.name == KNOWLEDGE_TOOL['name']
+                                   else next(tool for tool in TOOLS if tool['name'] == call.name))
+                result = {
+                    'error': result['error'],
+                    'expected_schema': tool_definition['parameters'],
+                    'defaults_for_omitted_arguments': TOOL_DEFAULT_ARGUMENTS.get(call.name, {}),
+                    'retry_instruction': (
+                        'Correct the arguments to match this schema and retry this tool call once. '
+                        'Percentage filters use fractions, for example 10% is 0.10.'
+                    ),
+                }
             if call.name == KNOWLEDGE_TOOL['name']:
                 knowledge_error = result.get('error')
                 for hit in result.get('matches', []):

@@ -4,15 +4,23 @@ This layer reads public Kalshi markets, maps explicit full-game player-stat even
 
 ## Commands
 
-From the project directory, using the existing environment and dependencies:
+From a clean checkout, initialize the configured live database once (without
+`--demo`). The scanner opens an existing database; it does not create one.
+Bootstrap with the same `NBA_CONFIG` value, if set, that the scanner will use.
 
 ```bash
-.venv/bin/python scan_kalshi.py
-.venv/bin/python scan_kalshi.py --top 6 --include-passes
-.venv/bin/python scan_kalshi.py --prop assists --min-edge 0.05 --include-passes
-.venv/bin/python scan_kalshi.py --candidates-only --json
-.venv/bin/python scan_kalshi.py --all --json
-.venv/bin/python -m unittest discover -s tests -v
+.venv-mcp/bin/python -m nba_platform.bootstrap
+```
+
+Then, from the project directory and with the project environment active:
+
+```bash
+python scan_kalshi.py
+python scan_kalshi.py --top 6 --include-passes
+python scan_kalshi.py --prop assists --min-edge 0.05 --include-passes
+python scan_kalshi.py --candidates-only --json
+python scan_kalshi.py --all --json
+python -m unittest discover -s tests -v
 ```
 
 Every command scans live data and appends a new scan. `--all` displays all discovered player records, including UNMAPPED, and overrides `--top`. `--candidates-only` returns all preliminary candidates without diagnostic fallback. It cannot be combined with `--all` or `--include-passes`. A result with no candidates is valid. Default terminal output shows diagnostic passes if there are no candidates; JSON does not silently change its filter.
@@ -73,7 +81,7 @@ Prices are dollars per $1 contract. Explicit `_dollars` fields take precedence; 
 - Minimum raw edge defaults to **0.10** (10 percentage points). This is a conservative screening choice with **no demonstrated optimality or trading validation**. Setting it to null disables candidates.
 - Model probability and maximum ECE filters default to null; explicit CLI values override them for that scan only.
 - Quote maximum age is 300 seconds; model snapshot maximum age is 900 seconds. Started games cannot become candidates.
-- `MODEL_PASS`: invalid/unavailable/unvalidated model, stale NBA data, OUT or uncertain player, missing lineup, unresolved teammate effects, insufficient history, out-of-validation-range line or other production risk. The unset normal-query recommendation threshold is excluded because this scanner has a separate policy.
+- `MODEL_PASS`: invalid/unavailable/unvalidated model, stale NBA data, OUT or uncertain player, missing lineup, unresolved teammate effects, insufficient history, out-of-validation-range line or other production risk. Insufficient history is reported as `INSUFFICIENT_HISTORICAL_DATA`; other inference failures remain `MODEL_OR_FEATURE_ERROR`. Kalshi discovery/API failures are separately recorded in the scan report and can make its status `PARTIAL`. The unset normal-query recommendation threshold is excluded because this scanner has a separate policy.
 - `MARKET_PASS`: usable model but missing/stale/closed quotes, unset threshold, or preliminary discrepancy/confidence filter not met.
 - `ACTIONABLE_CANDIDATE`: at least one usable side clears all preliminary filters. This means **research candidate only**. It does not authorize or execute a trade.
 - `UNMAPPED`: contract or player/game identity cannot be confidently linked.

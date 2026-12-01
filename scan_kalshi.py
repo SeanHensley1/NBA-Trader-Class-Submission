@@ -55,7 +55,7 @@ def main():
     try:
         # Existing NBA refresh messages must not corrupt JSON output.
         with contextlib.redirect_stdout(sys.stderr):
-            report,records=scan(load_config(args.config),settings,progress=progress)
+            report,records=scan(load_config(args.config, use_private_history=True),settings,progress=progress)
         filters=dict(prop=args.prop,minimum_raw_edge=args.min_edge,minimum_model_probability=args.min_probability,
                      maximum_ece=args.max_ece,player=args.player,team=args.team,game=args.game)
         rows=select_top(records,None if args.all or args.candidates_only else args.top,include_passes=args.include_passes or args.all,include_unmapped=args.all,**filters)
