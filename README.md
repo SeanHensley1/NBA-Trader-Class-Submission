@@ -19,10 +19,20 @@ flowchart LR
     P --> E[Opportunity and risk engine]
     K[Public Kalshi quotes] --> E
     E --> M[Read-only local tools and MCP]
-    M --> O[OpenAI assistant]
     R[Approved research and methodology] --> G[Local RAG retrieval]
-    G --> O
-    O --> U[Explanation with sources and risk flags]
+    M --> O[Optional orchestrator]
+    G --> RA[Research Agent]
+    O --> MA[Model Analyst]
+    O --> KA[Market Analyst]
+    O --> RKA[Risk Analyst]
+    O --> RA
+    MA --> O
+    KA --> O
+    RKA --> O
+    RA --> O
+    O --> U[Final evidence-grounded explanation]
+    M --> S[Existing single assistant]
+    S --> U
 ```
 
 | Part | Responsibility |
@@ -32,7 +42,7 @@ flowchart LR
 | Kalshi and the risk engine | Read public quotes, verify that a contract matches a pregame player and statistic, then compare model probability with the corresponding ask and apply risk checks. |
 | MCP | Expose the same eight read-only functions to local clients using stdio. |
 | RAG | Retrieve short passages from reviewed project documentation, with file and line citations. |
-| OpenAI | Select tools and explain the evidence. Current numbers come from the model and market tools. Research explains methodology and limitations. |
+| OpenAI | In the default mode, the assistant selects tools and explains evidence. Optional agent mode routes to specialists with separate evidence scopes before synthesis. |
 
 A large raw discrepancy can still be `MODEL_PASS` when the supporting data is
 stale or a relevant teammate effect has no validated adjustment. An analyst can
@@ -87,6 +97,22 @@ Ask “Why is teammate availability effect unvalidated? Cite the V1.1 research.�
 This works with the demo database. Use a real local NBA database for questions
 such as “What are the strongest current model-versus-market discrepancies?”
 or “Why was number two a MODEL_PASS?” Type `quit` to exit.
+
+To demonstrate multi-agent orchestration while keeping the original mode
+available, add `--agents`:
+
+```sh
+python ask_trader.py --agents
+python ask_trader.py --mcp --agents
+```
+
+The orchestrator routes model questions to the Model Analyst, quote questions to
+the Market Analyst, status questions to the Risk Analyst, and methodology or
+historical questions to the Research Agent. A combined disagreement question
+can invoke all four. `OPENAI_AGENT_MODEL` optionally overrides the model used
+for orchestrator and specialist responses; otherwise it follows `OPENAI_MODEL`.
+Each response reports which agents were invoked. Details and field-level
+evidence boundaries are in [multi-agent orchestration](docs/MULTI_AGENT.md).
 
 ### Live data and daily automation
 

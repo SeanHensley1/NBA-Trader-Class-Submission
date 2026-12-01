@@ -11,13 +11,23 @@ flowchart TD
   Kalshi[Public Kalshi quotes] --> Risk[Market mapping, comparison and risk checks]
   Model --> Risk
   Risk --> Tools[Shared read-only NBA Trader tools]
-  Tools --> MCP[Local MCP server]
-  MCP --> Client[MCP client or terminal in MCP mode]
-  Tools --> Chat[OpenAI terminal controller]
-  Client --> Chat
   Docs[Reviewed project documents] --> RAG[Local RAG vector search]
-  RAG --> Chat
-  Chat --> Answer[Explanation with identified evidence]
+  Tools --> MCP[Local MCP server]
+  MCP --> Orchestrator[Optional Orchestrator Agent]
+  Tools --> Orchestrator
+  RAG --> Research[Research Agent]
+  Orchestrator --> ModelAgent[Model Analyst Agent]
+  Orchestrator --> MarketAgent[Market Analyst Agent]
+  Orchestrator --> RiskAgent[Risk Analyst Agent]
+  Orchestrator --> Research
+  ModelAgent --> Orchestrator
+  MarketAgent --> Orchestrator
+  RiskAgent --> Orchestrator
+  Research --> Orchestrator
+  Orchestrator --> MultiAnswer[Multi-agent explanation]
+  Tools --> Single[Existing single-assistant controller]
+  MCP --> Single
+  Single --> SingleAnswer[Single-assistant explanation]
 ```
 
 ## Sources of evidence
@@ -39,8 +49,14 @@ cannot supply a missing current quote or player status.
 
 OpenAI coordinates tool requests and explains the returned evidence. Live facts,
 retrieved research and plausible interpretations have different evidentiary
-weight. This is single-assistant tool orchestration. The daily update and scan
-commands remain independently callable and can be scheduled separately.
+weight. The default remains single-assistant tool orchestration. The optional
+multi-agent mode adds a routing orchestrator with separate model, market, risk,
+and research evidence boundaries; each specialist receives only a compact,
+role-specific allowlist, and the orchestrator combines their interpretations.
+MCP continues to expose the same eight read-only tools, and local RAG supplies
+historical context only to the research role. See [multi-agent orchestration](MULTI_AGENT.md).
+The daily update and scan commands remain independently callable and can be
+scheduled separately.
 
 ## Why retain the direct V3 points model?
 

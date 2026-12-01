@@ -2,6 +2,7 @@
 
 import argparse
 from collections import deque
+from functools import partial
 import json
 import logging
 import os
@@ -12,6 +13,11 @@ from dotenv import dotenv_values
 from openai import DefaultHttpxClient, OpenAI
 
 from nba_platform.rag.index import ProjectKnowledge
+from nba_multi_agent import (
+    AGENT_INSTRUCTIONS, AGENT_NAMES, ORCHESTRATOR_INSTRUCTIONS,
+    SYNTHESIS_INSTRUCTIONS, has_unsupported_number, makes_unsupported_profit_claim,
+    protected_risk_status, route_agents, scoped_evidence,
+)
 from trader_chat_tools import MarketUnavailable, RISK_MEANINGS, TraderTools
 from trader_tool_contracts import (
     STRING, TOOLS, TOOL_DEFAULT_ARGUMENTS, TOOL_PROPERTIES, ToolArgumentError,
@@ -24,6 +30,7 @@ MISSING_KEY = 'OpenAI API key missing. Set OPENAI_API_KEY in the project .env fi
 MARKET_UNAVAILABLE = 'Kalshi market data could not be refreshed.'
 MAX_REQUESTS_PER_TURN = 7
 MAX_QUESTION_CHARS = 2000
+MAX_AGENT_TOOL_REQUESTS = 2
 
 INSTRUCTIONS = """
 You are NBA Trader AI, a read-only terminal assistant. Local tool results are the
@@ -153,15 +160,19 @@ def terminal_text(value):
 
 
 class Chat:
-    def __init__(self, client, tools, model=DEFAULT_MODEL, secrets=(), knowledge=None):
+    def __init__(self, client, tools, model=DEFAULT_MODEL, secrets=(), knowledge=None,
+                 agents=False, agent_model=None):
         self.client = client
         self.tools = tools
         self.model = model
+        self.agents = agents
+        self.agent_model = agent_model or model
         self.knowledge = knowledge
         self.secrets = tuple(value for value in secrets if value and len(value) >= 8)
         self.history = deque(maxlen=6)
         self.last_ranking = None
         self.request_count = 0
+        self.last_agents_invoked = []
 
     def redact(self, text):
         for secret in self.secrets:
@@ -195,8 +206,168 @@ class Chat:
             return {'error': ('Project knowledge is unavailable.' if retrieval
                               else 'Local NBA Trader data could not be retrieved.')}, None
 
+    def _answer_with_agents(self, question):
+        routes = route_agents(question)
+        self.last_agents_invoked = [AGENT_NAMES[agent] for agent in routes]
+        if not routes:
+            return ('Please ask about NBA Trader model evidence, Kalshi market data, '
+                    'risk status, or project research.')
+
+        self.tools.begin_turn()
+        instructions = ORCHESTRATOR_INSTRUCTIONS
+        tools = TOOLS
+        if self.knowledge is not None:
+            tools = [*tools, KNOWLEDGE_TOOL]
+        if self.last_ranking is not None:
+            instructions += '\nMost recent displayed ranking and filters: ' + self.redact(
+                json.dumps(self.last_ranking, ensure_ascii=False))
+
+        messages = [*self.history, {'role': 'user', 'content': question}]
+        tool_results = []
+        sources = {}
+        ranking = filters = None
+        gather_error = None
+        for attempt in range(MAX_AGENT_TOOL_REQUESTS):
+            try:
+                self.request_count += 1
+                response = self.client.responses.create(
+                    model=self.agent_model, instructions=instructions, input=list(messages),
+                    tools=tools, tool_choice='required' if attempt == 0 else 'auto',
+                    parallel_tool_calls=False, max_output_tokens=350, store=False,
+                )
+            except Exception:
+                return 'Multi-agent evidence gathering unavailable.'
+            calls = [item for item in response.output if item.type == 'function_call']
+            if not calls:
+                if attempt == 0:
+                    return 'The orchestrator did not retrieve evidence; no specialist interpretation was generated.'
+                break
+            if len(calls) != 1:
+                return 'The orchestrator returned an unsupported number of tool calls.'
+            call = calls[0]
+            result, args = self.dispatch(call.name, call.arguments)
+            argument_error = result.pop('_argument_validation_error', False)
+            if argument_error:
+                if attempt + 1 == MAX_AGENT_TOOL_REQUESTS:
+                    return terminal_text(self.redact(result['error']))
+                definition = (KNOWLEDGE_TOOL if call.name == KNOWLEDGE_TOOL['name']
+                              else next((tool for tool in TOOLS if tool['name'] == call.name), None))
+                if definition is not None:
+                    result.update(
+                        expected_schema=definition['parameters'],
+                        retry_instruction='Correct the tool arguments to match the supplied schema and retry once.',
+                    )
+            tool_results.append((call.name, result))
+            gather_error = result.get('error') or gather_error
+            if call.name == KNOWLEDGE_TOOL['name']:
+                for hit in result.get('matches', []):
+                    if len(sources) < 6 and isinstance(hit, dict):
+                        sources[(hit.get('source'), hit.get('line'), hit.get('section'))] = None
+            if call.name == 'get_top_opportunities' and 'results' in result:
+                ranking, filters = result, args
+            messages.extend([
+                {'type': 'function_call', 'name': call.name, 'call_id': call.call_id,
+                 'arguments': self.redact(call.arguments)},
+                {'type': 'function_call_output', 'call_id': call.call_id,
+                 'output': self.redact(json.dumps(result, ensure_ascii=False, allow_nan=False))},
+            ])
+
+        if not tool_results:
+            return gather_error or 'No evidence was retrieved; no specialist interpretation was generated.'
+        agent_outputs = {}
+        agent_evidence = {}
+        for agent in routes:
+            evidence = scoped_evidence(agent, tool_results)
+            agent_evidence[agent] = evidence
+            try:
+                self.request_count += 1
+                agent_input = self.redact(json.dumps(
+                    {'question': question, 'evidence': evidence},
+                    ensure_ascii=False, allow_nan=False,
+                ))
+                response = self.client.responses.create(
+                    model=self.agent_model, instructions=AGENT_INSTRUCTIONS[agent],
+                    input=[{'role': 'user', 'content': agent_input}],
+                    tools=[], tool_choice='none', max_output_tokens=300, store=False,
+                )
+                text = terminal_text(self.redact(response.output_text.strip()))
+            except Exception:
+                text = 'This specialist is unavailable; no interpretation was generated.'
+            if not text:
+                text = 'This specialist returned no interpretation.'
+            if has_unsupported_number(text, evidence):
+                text = 'This specialist response included a numeric claim absent from its evidence and was withheld.'
+            if agent == 'market' and makes_unsupported_profit_claim(text, evidence):
+                text = 'This Market Analyst response treated a raw gap as validated profitability and was withheld.'
+            agent_outputs[agent] = text
+
+        synthesis_input = {
+            'question': question,
+            'specialist_interpretations': [
+                {'agent': AGENT_NAMES[agent], 'interpretation': agent_outputs[agent]}
+                for agent in routes
+            ],
+        }
+        try:
+            self.request_count += 1
+            response = self.client.responses.create(
+                model=self.agent_model, instructions=SYNTHESIS_INSTRUCTIONS,
+                input=[{'role': 'user', 'content': json.dumps(
+                    synthesis_input, ensure_ascii=False, allow_nan=False,
+                )}],
+                tools=[], tool_choice='none', max_output_tokens=500, store=False,
+            )
+            answer = terminal_text(self.redact(response.output_text.strip()))
+        except Exception:
+            answer = ''
+        if not answer:
+            answer = 'Multi-agent synthesis unavailable; specialist interpretations were not presented as a final answer.'
+
+        # A specialist or synthesizer cannot replace the scanner's authoritative classification.
+        statuses = protected_risk_status(tool_results)
+        if has_unsupported_number(answer, synthesis_input):
+            answer = 'The orchestrator synthesis included a numeric claim absent from specialist evidence and was withheld.'
+        elif makes_unsupported_profit_claim(answer, agent_evidence.get('market', {})):
+            answer = 'The orchestrator synthesis treated a raw gap as validated profitability and was withheld.'
+        elif any(status in ('MODEL_PASS', 'MARKET_PASS') for status in statuses.values()) and not any(
+            status == 'ACTIONABLE_CANDIDATE' for status in statuses.values()
+        ) and re.search(
+            r'\b(?:ACTIONABLE_CANDIDATE|candidate|actionable)\b', answer, re.I
+        ):
+            answer = ('The Orchestrator output conflicted with the system classification and was withheld. '
+                      'The current risk status remains ' +
+                      ', '.join(sorted(set(statuses.values())
+                                       & {'MODEL_PASS', 'MARKET_PASS'})) + '.')
+        elif statuses:
+            status_note = 'Current system status: ' + '; '.join(
+                f'{identity}: {status}' for identity, status in sorted(statuses.items())
+            ) + '.'
+            if not all(status in answer for status in statuses.values()):
+                answer = status_note + '\n\n' + answer
+
+        self.history.extend([
+            {'role': 'user', 'content': question},
+            {'role': 'assistant', 'content': answer},
+        ])
+        if sources:
+            citations = '\n'.join(
+                f"- {source}:{line} — {section}" for source, line, section in sources
+            )
+            answer += '\n\nRetrieved project sources\n' + terminal_text(self.redact(citations))
+        if ranking is not None:
+            self.last_ranking = {
+                'filters': filters,
+                'ranked_tickers': [{'rank': row['rank'], 'ticker': row['ticker'], 'side': row['side']}
+                                   for row in ranking.get('results', [])],
+            }
+            answer = terminal_text(self.redact(ranking_display(ranking))) + '\n\n' + answer
+        answer += '\n\nAgents invoked: ' + ', '.join(self.last_agents_invoked)
+        return answer
+
     def answer(self, question):
         question = self.redact(question[:MAX_QUESTION_CHARS])
+        if self.agents:
+            return self._answer_with_agents(question)
         self.tools.begin_turn()
         instructions = INSTRUCTIONS
         tools = TOOLS
@@ -304,7 +475,7 @@ class Chat:
         return MARKET_UNAVAILABLE if market_failed else UNAVAILABLE
 
 
-def main(input_fn=input, output=print, tools=None):
+def main(input_fn=input, output=print, tools=None, agents=False):
     logging.disable(logging.CRITICAL)
     try:
         env = dotenv_values(Path(__file__).resolve().with_name('.env'), interpolate=False)
@@ -316,6 +487,7 @@ def main(input_fn=input, output=print, tools=None):
         output(MISSING_KEY)
         return 1
     model = (os.getenv('OPENAI_MODEL') or env.get('OPENAI_MODEL') or DEFAULT_MODEL).strip() or DEFAULT_MODEL
+    agent_model = (os.getenv('OPENAI_AGENT_MODEL') or env.get('OPENAI_AGENT_MODEL') or model).strip() or model
     try:
         if tools is None:
             tools = TraderTools(on_refresh=lambda: output('Refreshing Kalshi markets and production model context…'))
@@ -327,9 +499,11 @@ def main(input_fn=input, output=print, tools=None):
     secrets = [key, env.get('BALLDONTLIE_API_KEY'), os.getenv('BALLDONTLIE_API_KEY'),
                env.get('KALSHI_API_KEY'), env.get('KALSHI_API_KEY_ID')]
     with client:
-        chat = Chat(client, tools, model, secrets, knowledge=ProjectKnowledge())
+        chat = Chat(client, tools, model, secrets, knowledge=ProjectKnowledge(),
+                    agents=agents, agent_model=agent_model)
+        architecture = 'Multi-agent orchestration' if agents else 'Single-assistant mode'
         output('NBA Trader AI 🏀\nAsk me about props, model projections, Kalshi prices, risks, or opportunities.\n'
-               'Type `quit` to exit.')
+               f'{architecture}. Type `quit` to exit.')
         while True:
             try:
                 question = input_fn('\nNBA Trader AI > ').strip()
@@ -346,8 +520,11 @@ def main(input_fn=input, output=print, tools=None):
 def cli():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--mcp', action='store_true', help='Route live tools through a local stdio MCP server.')
-    if not parser.parse_args().mcp:
-        return main()
+    parser.add_argument('--agents', action='store_true',
+                        help='Use the orchestrator and read-only specialist agents.')
+    args = parser.parse_args()
+    if not args.mcp:
+        return main(agents=args.agents)
     try:
         import asyncio
         from trader_mcp_client import run_chat
@@ -355,7 +532,7 @@ def cli():
         print('MCP mode requires the MCP environment. See docs/MCP.md.')
         return 1
     try:
-        return asyncio.run(run_chat(main))
+        return asyncio.run(run_chat(partial(main, agents=args.agents)))
     except KeyboardInterrupt:
         return 0
     except Exception:

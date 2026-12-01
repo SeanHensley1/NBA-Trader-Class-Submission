@@ -154,3 +154,20 @@ class MCPTests(unittest.IsolatedAsyncioTestCase):
         outputs = [json.loads(item['output']) for item in messages if item.get('type') == 'function_call_output']
         self.assertEqual(outputs[0]['result']['ticker'], 'HARDEN')
         self.assertEqual(outputs[1]['matches'][0]['source'], 'docs/v1_1/REPORT.md')
+
+    async def test_multi_agent_mode_uses_existing_read_only_mcp_tools(self):
+        client = Mock()
+        client.responses.create.side_effect = [
+            request('get_top_opportunities', {}),
+            reply('Evidence collection complete.'),
+            reply('The supplied production model evidence is available.'),
+            reply('The model evidence is available without a market conclusion.'),
+        ]
+        proxy = MCPTraderTools(self.session, asyncio.get_running_loop())
+        chat = Chat(client, proxy, agents=True)
+        answer = await asyncio.to_thread(
+            chat.answer, 'What does the model say about the top points opportunity?',
+        )
+        self.assertIn('Agents invoked: Model Analyst', answer)
+        self.assertNotIn('Market Analyst', answer)
+        self.assertEqual(len((await self.session.list_tools()).tools), 8)
