@@ -1,0 +1,4 @@
+# Optional standalone authentication verifier; no model dependency changes.
+requests==2.32.5
+python-dotenv==1.2.1
+cryptography==50.0.2

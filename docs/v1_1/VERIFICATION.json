@@ -1,0 +1,149 @@
+{
+  "fingerprints_checked": 33,
+  "fingerprint_mismatches": [],
+  "sqlite_quick_check": "ok",
+  "database_comparison": {
+    "players": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "player_game_stats": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "player_load_status": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "player_advanced_stats": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "advanced_load_status": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "injury_snapshots": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "data_freshness": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "pipeline_runs": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "events": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "schedule_games": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "game_sync": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "roster_snapshots": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "injury_batches": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "model_registry": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "predictions": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "market_snapshots": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "opportunities": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "decisions": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "trades": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "api_capabilities": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "raw_stat_records": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "supplemental_sync": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "lineup_snapshots": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "prop_model_registry": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "prop_predictions": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    },
+    "live_snapshots": {
+      "removed_or_changed": 0,
+      "added_or_changed": 0
+    }
+  },
+  "tests": {
+    "full_suite": "33 passed, 0 failed (final run after implementation)",
+    "new_tests": "12 passed, 0 failed",
+    "completed_artifacts": "30 target/fold results, temporal boundaries, artifact fingerprints and active model loading verified"
+  },
+  "cli": "11 prop formats plus follow-up passed offline on a copied database; no network refresh claimed",
+  "production_migrations": [],
+  "sidecar_migrations": [
+    "data/research/prospective.sqlite: CREATE TABLE settlements"
+  ],
+  "promoted_models": [],
+  "files_created": [
+    "backfill_v11.py",
+    "docs/v1_1/ACTIVE_MODEL_AUDIT.json",
+    "docs/v1_1/AUDIT.md",
+    "docs/v1_1/CONTINUATION.md",
+    "docs/v1_1/DATA_ACCESS.json",
+    "docs/v1_1/FEATURE_STATUS.md",
+    "docs/v1_1/REPORT.md",
+    "docs/v1_1/VERIFICATION.json",
+    "docs/v1_1/prospective.json",
+    "evaluate_prospective.py",
+    "nba_platform/research/__init__.py",
+    "nba_platform/research/contexts.py",
+    "nba_platform/research/features.py",
+    "nba_platform/research/models.py",
+    "nba_platform/research/monitoring.py",
+    "nba_platform/research/status.py",
+    "run_v11_research.py",
+    "summarize_v11.py",
+    "tests/test_v11.py"
+  ],
+  "generated_directories": [
+    "data/research/v1_1_backfill",
+    "models/research/v1_1_20261112",
+    "backups/v1_1_20261112T194816Z"
+  ],
+  "existing_production_source_files_modified": []
+}

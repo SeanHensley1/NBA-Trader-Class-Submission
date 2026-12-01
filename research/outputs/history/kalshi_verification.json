@@ -1,0 +1,169 @@
+{
+  "report": {
+    "scan_id": "f26e1df8-21e6-47d4-b598-d759be8c30a2",
+    "started_at": "2026-11-17T02:56:29.868738+00:00",
+    "completed_at": "2026-11-17T02:57:58.431190+00:00",
+    "status": "COMPLETE",
+    "errors": [],
+    "series_examined": 4300,
+    "nba_series": 209,
+    "markets_examined": 13926,
+    "nba_markets_detected": 13926,
+    "player_props_detected": 5557,
+    "parsed": 1154,
+    "mapped": 0,
+    "unmapped": 5557,
+    "probabilities_attached": 0,
+    "yes_edges": 0,
+    "no_edges": 0,
+    "by_prop": {
+      "unsupported": 4403,
+      "assists": 192,
+      "points": 243,
+      "pra": 177,
+      "rebounds": 258,
+      "threes": 284
+    },
+    "mapped_by_prop": {},
+    "statuses": {
+      "UNMAPPED": 5557
+    },
+    "settings": {
+      "attempts": 3,
+      "timeout_seconds": 20,
+      "request_delay_seconds": 0.12,
+      "max_pages": 200,
+      "max_quote_age_seconds": 300,
+      "minimum_raw_edge": 0.1,
+      "policy_status": "PRELIMINARY_NOT_VALIDATED",
+      "max_model_age_seconds": 900,
+      "minimum_model_probability": null,
+      "maximum_ece": null
+    },
+    "discovery_scope": "All open markets in metadata-identified NBA Sports series; not all exchange markets",
+    "price_note": "REST snapshots may lag. Conditional probability minus displayed ask, not EV or a profitability claim.",
+    "mapping_success_rate": 0.0
+  },
+  "production_probability_checks": 0,
+  "max_probability_difference": null,
+  "raw_edge_checks": 0,
+  "model_and_dataset_fingerprints_unchanged": true,
+  "registries_unchanged": true,
+  "intentional_source_changes": [
+    "nba_platform/engine.py"
+  ],
+  "total_scan_runs": 3,
+  "current_scan_table_rows": {
+    "kalshi_market_snapshots": 5557,
+    "kalshi_market_mappings": 5557,
+    "kalshi_model_comparisons": 5557
+  },
+  "previous_scan_retained": true,
+  "mapping_reasons": {
+    "UNSUPPORTED_CONTRACT_VARIANT": 4141,
+    "MARKET_GAME_ALREADY_STARTED_OR_FINISHED": 1154,
+    "UNSUPPORTED_PROP": 171,
+    "UNSUPPORTED_THRESHOLD_WORDING": 67,
+    "UNRECOGNIZED_RESOLUTION_RULE": 24
+  },
+  "risk_flags": {},
+  "model_errors": {},
+  "tests": {
+    "passed": 57,
+    "failed": 0,
+    "skipped": 0
+  },
+  "no_execution_capability_added": true,
+  "live_model_connection_status": "BLOCKED_NO_ELIGIBLE_PREGAME_CONTRACTS",
+  "historical_verification": {
+    "scope": "Historical verification of the genuine November 12 Pacific live scan; NOT current opportunities",
+    "scan_id": "7e7d6e6e-d179-4f4d-a04a-fd5c079fc689",
+    "probabilities_verified": 447,
+    "max_probability_difference": 0.0,
+    "historical_raw_edge_arithmetic_examples": [
+      {
+        "ticker": "KXNBAPTS-26NOV13ATLCHI-CHIPWILLIAMS44-10",
+        "player": "Patrick Williams",
+        "prop": "points",
+        "operator": ">=",
+        "threshold": 10,
+        "game_date": "2026-11-13",
+        "model_as_of": "2026-11-13T06:07:51.316585+00:00",
+        "quote_as_of": "2026-11-13T06:05:57.098778+00:00",
+        "quote_age_seconds": 114.217807,
+        "projection": 8.47016106789399,
+        "model_yes_probability": 0.36563307493540054,
+        "model_no_probability": 0.6343669250645995,
+        "yes_ask": 0.49,
+        "no_ask": 0.66,
+        "raw_yes_edge": -0.12436692506459945,
+        "raw_no_edge": -0.025633074935400568,
+        "model_version": "props_v1_20261112",
+        "risk_flags": [
+          "TEAMMATE_AVAILABILITY_EFFECT_UNVALIDATED",
+          "LINEUP_UNKNOWN_OR_STALE",
+          "NO_RECOMMENDATION_THRESHOLD_CONFIGURED"
+        ]
+      },
+      {
+        "ticker": "KXNBAPTS-26NOV13ATLCHI-CHIPWILLIAMS44-15",
+        "player": "Patrick Williams",
+        "prop": "points",
+        "operator": ">=",
+        "threshold": 15,
+        "game_date": "2026-11-13",
+        "model_as_of": "2026-11-13T06:07:51.316585+00:00",
+        "quote_as_of": "2026-11-13T06:05:57.098778+00:00",
+        "quote_age_seconds": 114.217807,
+        "projection": 8.47016106789399,
+        "model_yes_probability": 0.13220940550133098,
+        "model_no_probability": 0.867790594498669,
+        "yes_ask": 0.19,
+        "no_ask": 0.9,
+        "raw_yes_edge": -0.05779059449866902,
+        "raw_no_edge": -0.032209405501331,
+        "model_version": "props_v1_20261112",
+        "risk_flags": [
+          "TEAMMATE_AVAILABILITY_EFFECT_UNVALIDATED",
+          "LINEUP_UNKNOWN_OR_STALE",
+          "NO_RECOMMENDATION_THRESHOLD_CONFIGURED"
+        ]
+      }
+    ],
+    "caveat": "Original end-of-scan edges were correctly withheld as stale. Examples reconstruct arithmetic using original stored quotes that were fresh when these model outputs were computed. No current or prospective profitability claim."
+  },
+  "unchanged_existing_tables": [
+    "advanced_load_status",
+    "decisions",
+    "events",
+    "game_sync",
+    "lineup_snapshots",
+    "live_snapshots",
+    "market_snapshots",
+    "model_registry",
+    "opportunities",
+    "pipeline_runs",
+    "player_advanced_stats",
+    "player_game_stats",
+    "player_load_status",
+    "players",
+    "predictions",
+    "prop_model_registry",
+    "raw_stat_records",
+    "supplemental_sync",
+    "trades"
+  ],
+  "changed_context_audit_tables": [
+    "api_capabilities",
+    "data_freshness",
+    "injury_batches",
+    "injury_snapshots",
+    "prop_predictions",
+    "roster_snapshots",
+    "schedule_games",
+    "sqlite_sequence"
+  ],
+  "added_index": "kalshi_roster_player_time",
+  "bid_ask_field_coverage": 5557,
+  "timestamp_field_coverage": 5557
+}

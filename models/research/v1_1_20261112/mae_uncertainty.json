@@ -1,0 +1,272 @@
+[
+  {
+    "fold": "historical",
+    "target": "points",
+    "dates": 17,
+    "mae_delta": -0.10240252265936967,
+    "lower": -0.19430725670294516,
+    "upper": -0.016298663026437843,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "rebounds",
+    "dates": 17,
+    "mae_delta": -0.029316536074899036,
+    "lower": -0.07354922036141529,
+    "upper": 0.011488808758508788,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "assists",
+    "dates": 17,
+    "mae_delta": -0.031368064296345866,
+    "lower": -0.049329217905127516,
+    "upper": -0.011781103735630526,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "threes",
+    "dates": 17,
+    "mae_delta": -0.006513120880072942,
+    "lower": -0.022251112141030833,
+    "upper": 0.008976710985767161,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "turnovers",
+    "dates": 17,
+    "mae_delta": 0.011112985504539763,
+    "lower": -0.0007266462585849195,
+    "upper": 0.023057966096140168,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "fgm",
+    "dates": 17,
+    "mae_delta": -0.059650494379822394,
+    "lower": -0.09720645583483746,
+    "upper": -0.023628192389848618,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "fga",
+    "dates": 17,
+    "mae_delta": -0.04743042947803877,
+    "lower": -0.09416094593771364,
+    "upper": -0.00044540825761351554,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "minutes",
+    "dates": 17,
+    "mae_delta": -0.03860690314623927,
+    "lower": -0.16430760945015602,
+    "upper": 0.09908969127122835,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "fg3a",
+    "dates": 17,
+    "mae_delta": 0.0117638656086414,
+    "lower": -0.014201038241665105,
+    "upper": 0.037043984762798375,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "fta",
+    "dates": 17,
+    "mae_delta": 0.015634398631894753,
+    "lower": -0.0208386828874711,
+    "upper": 0.051677925910563804,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "ftm",
+    "dates": 17,
+    "mae_delta": -0.036792774939142125,
+    "lower": -0.06583411657135937,
+    "upper": -0.008830878934166864,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "pra",
+    "dates": 17,
+    "mae_delta": -0.05877350542686699,
+    "lower": -0.13126890920790882,
+    "upper": 0.014654730173353432,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "pr",
+    "dates": 17,
+    "mae_delta": -0.08040692857231413,
+    "lower": -0.16958845691876998,
+    "upper": 0.013997115092450078,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "pa",
+    "dates": 17,
+    "mae_delta": -0.11674338093213432,
+    "lower": -0.21433147985883805,
+    "upper": -0.024662760625951963,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "historical",
+    "target": "ra",
+    "dates": 17,
+    "mae_delta": -0.025217183136419852,
+    "lower": -0.08377196793010744,
+    "upper": 0.02892720321028509,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "points",
+    "dates": 3,
+    "mae_delta": -0.17406689106030448,
+    "lower": -0.21141114581146536,
+    "upper": -0.13923446996400335,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "rebounds",
+    "dates": 3,
+    "mae_delta": 0.017981558686630317,
+    "lower": -0.00033814356070490975,
+    "upper": 0.05624760037877815,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "assists",
+    "dates": 3,
+    "mae_delta": -0.015413295918657921,
+    "lower": -0.038570607759211895,
+    "upper": 0.002369953907454581,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "threes",
+    "dates": 3,
+    "mae_delta": -0.008477573742959321,
+    "lower": -0.02621613091615403,
+    "upper": 0.0050539104533499045,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "turnovers",
+    "dates": 3,
+    "mae_delta": 0.013929688236433035,
+    "lower": 0.006679025910336916,
+    "upper": 0.0287914336055482,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "fgm",
+    "dates": 3,
+    "mae_delta": -0.04072246499240895,
+    "lower": -0.053017426158393006,
+    "upper": -0.03432702172405298,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "fga",
+    "dates": 3,
+    "mae_delta": -0.03224842082399748,
+    "lower": -0.10460644783278845,
+    "upper": 0.030764915558857693,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "minutes",
+    "dates": 3,
+    "mae_delta": -0.050442203495830285,
+    "lower": -0.11136143503656847,
+    "upper": 0.01776943925454292,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "fg3a",
+    "dates": 3,
+    "mae_delta": -0.013382583924388403,
+    "lower": -0.04815411799892621,
+    "upper": 0.015114613241178746,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "fta",
+    "dates": 3,
+    "mae_delta": -0.015496658912931505,
+    "lower": -0.02902277791494584,
+    "upper": 0.006838701682312602,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "ftm",
+    "dates": 3,
+    "mae_delta": -0.07639586380820607,
+    "lower": -0.10935473107313141,
+    "upper": -0.059822190666185174,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "pra",
+    "dates": 3,
+    "mae_delta": -0.11195037652196049,
+    "lower": -0.1933659862936383,
+    "upper": -0.005302325506193671,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "pr",
+    "dates": 3,
+    "mae_delta": -0.1736762188227141,
+    "lower": -0.2511842833095201,
+    "upper": -0.10225685131052453,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "pa",
+    "dates": 3,
+    "mae_delta": -0.14057941037081445,
+    "lower": -0.24260056520860895,
+    "upper": -0.06893998647337478,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  },
+  {
+    "fold": "current",
+    "target": "ra",
+    "dates": 3,
+    "mae_delta": 0.008796699475465353,
+    "lower": -0.018160616798029865,
+    "upper": 0.06513703705648345,
+    "note": "Date-cluster bootstrap, conditional on selected model; three-date intervals are unstable"
+  }
+]

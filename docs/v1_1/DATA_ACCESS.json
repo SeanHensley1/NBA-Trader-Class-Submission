@@ -1,0 +1,73 @@
+{
+  "lineup_stats": {
+    "status": "AVAILABLE",
+    "records": 6255,
+    "games": 170,
+    "earliest": "2026-10-20",
+    "latest": "2026-11-11",
+    "endpoint": "/nba/v1/lineup_stats",
+    "captured_at": "2026-11-12T19:56:34.153173+00:00"
+  },
+  "lineups_probe": {
+    "status": "AVAILABLE",
+    "records": 20,
+    "games": 1,
+    "earliest": "2026-11-09",
+    "latest": "2026-11-09",
+    "endpoint": "/nba/v1/lineups",
+    "captured_at": "2026-11-12T19:57:12.924211+00:00"
+  },
+  "possessions": {
+    "status": "AVAILABLE",
+    "records": 3818,
+    "games": 169,
+    "earliest": "2026-10-20",
+    "latest": "2026-11-11",
+    "endpoint": "/nba/v1/stats/tracking",
+    "captured_at": "2026-11-12T19:51:22.797581+00:00"
+  },
+  "passing": {
+    "status": "AVAILABLE",
+    "records": 3818,
+    "games": 169,
+    "earliest": "2026-10-20",
+    "latest": "2026-11-11",
+    "endpoint": "/nba/v1/stats/tracking",
+    "captured_at": "2026-11-12T19:50:02.950466+00:00"
+  },
+  "drives": {
+    "status": "AVAILABLE",
+    "records": 3818,
+    "games": 169,
+    "earliest": "2026-10-20",
+    "latest": "2026-11-11",
+    "endpoint": "/nba/v1/stats/tracking",
+    "captured_at": "2026-11-12T19:50:43.184064+00:00"
+  },
+  "plays_probe": {
+    "status": "AVAILABLE",
+    "records": 467,
+    "games": 1,
+    "earliest": "2026-11-09",
+    "latest": "2026-11-09",
+    "endpoint": "/nba/v1/plays",
+    "captured_at": "2026-11-12T19:57:11.993257+00:00"
+  },
+  "matchups": {
+    "status": "AVAILABLE",
+    "records": 34244,
+    "games": 168,
+    "earliest": "2026-10-20",
+    "latest": "2026-11-11",
+    "endpoint": "/nba/v1/matchups",
+    "captured_at": "2026-11-12T19:57:10.973191+00:00"
+  },
+  "historical_availability": {
+    "status": "NOT_READY",
+    "reason": "No historical pregame roster/availability archive. Co-participation observations do not establish known pregame injury absences."
+  },
+  "lineups": {
+    "status": "EXPERIMENTAL",
+    "reason": "Per-game five-player combination ratings and possessions available; lagged aggregates evaluated. No future lineup assignment or reconstructed full historical stints."
+  }
+}

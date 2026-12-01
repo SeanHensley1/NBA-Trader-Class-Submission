@@ -1,0 +1,110 @@
+{
+  "historical": {
+    "boundaries": {
+      "name": "historical",
+      "train_end": "2026-04-15",
+      "selection_end": "2026-04-30",
+      "bank_end": "2026-05-07",
+      "calibration_end": "2026-05-15",
+      "test_end": "2026-06-13"
+    },
+    "blocks": {
+      "fit": {
+        "rows": 58997,
+        "start": "2023-12-02",
+        "end": "2026-04-15"
+      },
+      "selection": {
+        "rows": 933,
+        "start": "2026-04-17",
+        "end": "2026-04-30"
+      },
+      "residual_bank": {
+        "rows": 293,
+        "start": "2026-05-01",
+        "end": "2026-05-07"
+      },
+      "calibration": {
+        "rows": 270,
+        "start": "2026-05-08",
+        "end": "2026-05-15"
+      },
+      "test": {
+        "rows": 369,
+        "start": "2026-05-17",
+        "end": "2026-06-13"
+      }
+    },
+    "chosen": {
+      "fga": "decay_365",
+      "assists": "full",
+      "turnovers": "blowout",
+      "minutes": "minutes",
+      "fg3a": "minutes",
+      "fta": "structural_chain",
+      "fgm": "structural_chain",
+      "threes": "structural_chain",
+      "points": "structural_chain",
+      "rebounds": "pace",
+      "ftm": "structural_chain",
+      "pra": "sum_of_components",
+      "pr": "sum_of_components",
+      "pa": "sum_of_components",
+      "ra": "sum_of_components"
+    }
+  },
+  "current": {
+    "boundaries": {
+      "name": "current",
+      "train_end": "2026-10-26",
+      "selection_end": "2026-11-02",
+      "bank_end": "2026-11-05",
+      "calibration_end": "2026-11-08",
+      "test_end": "2026-11-11"
+    },
+    "blocks": {
+      "fit": {
+        "rows": 61910,
+        "start": "2023-12-02",
+        "end": "2026-10-26"
+      },
+      "selection": {
+        "rows": 1093,
+        "start": "2026-10-27",
+        "end": "2026-11-02"
+      },
+      "residual_bank": {
+        "rows": 329,
+        "start": "2026-11-04",
+        "end": "2026-11-05"
+      },
+      "calibration": {
+        "rows": 450,
+        "start": "2026-11-06",
+        "end": "2026-11-08"
+      },
+      "test": {
+        "rows": 483,
+        "start": "2026-11-09",
+        "end": "2026-11-11"
+      }
+    },
+    "chosen": {
+      "fga": "decay_90",
+      "assists": "role_usage",
+      "turnovers": "season_2",
+      "minutes": "minutes",
+      "fg3a": "season_4",
+      "fta": "rolling",
+      "fgm": "structural_chain",
+      "threes": "structural_chain",
+      "points": "structural_chain",
+      "rebounds": "decay_90",
+      "ftm": "structural_chain",
+      "pra": "sum_of_components",
+      "pr": "sum_of_components",
+      "pa": "sum_of_components",
+      "ra": "sum_of_components"
+    }
+  }
+}

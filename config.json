@@ -1,0 +1,90 @@
+{
+  "database": "nba_trader.db",
+  "model_path": "models/best_points_model_v3.joblib",
+  "model_version": "pregame_v3",
+  "feature_version": "v3",
+  "timezone": "America/Los_Angeles",
+  "prediction_horizon_days": 180,
+  "refresh_overlap_days": 3,
+  "request_delay_seconds": 1,
+  "stale_hours": {
+    "games": 30,
+    "advanced": 48,
+    "injuries": 12,
+    "schedule": 6,
+    "rosters": 24,
+    "markets": 1,
+    "lineups": 2,
+    "tracking": 48
+  },
+  "paper_mode": true,
+  "live_trading_enabled": false,
+  "market_provider": null,
+  "strategy": {
+    "enabled": false,
+    "version": null,
+    "rules": {}
+  },
+  "risk": {
+    "enabled": false,
+    "limits": {}
+  },
+  "export_csv": true,
+  "min_history": 20,
+  "recency_windows": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "api_attempts": 3,
+  "api_timeout_seconds": 20,
+  "model_directory": "models/props",
+  "supplemental_days": 3,
+  "enabled_props": [
+    "points",
+    "rebounds",
+    "assists",
+    "threes",
+    "turnovers",
+    "fgm",
+    "fga",
+    "pra",
+    "pr",
+    "pa",
+    "ra"
+  ],
+  "recommendations": {
+    "minimum_probability": null,
+    "max_model_age_days": 120,
+    "require_lineup": true,
+    "max_minutes_cv": null,
+    "disagreement_threshold": null
+  },
+  "validation": {
+    "min_test_rows": 500,
+    "max_ece": 0.05,
+    "max_mae_ratio": 1.02,
+    "min_calibration_rows": 500
+  },
+  "training": {
+    "max_iter": 100,
+    "learning_rate": 0.06,
+    "min_samples_leaf": 40,
+    "max_leaf_nodes": 15,
+    "recency_half_life_days": 365
+  },
+  "supplemental_families": [
+    "passing",
+    "drives",
+    "possessions",
+    "rebounding",
+    "catchshoot",
+    "pullupshot",
+    "painttouch",
+    "posttouch",
+    "defense",
+    "matchups"
+  ],
+  "optional_retry_hours": 24
+}

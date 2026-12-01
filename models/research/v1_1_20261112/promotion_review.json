@@ -1,0 +1,422 @@
+[
+  {
+    "fold": "historical",
+    "target": "points",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "rebounds",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "assists",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "threes",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "turnovers",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "fgm",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "fga",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "minutes",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "fg3a",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "fta",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "ftm",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "pra",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "pr",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "pa",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "historical",
+    "target": "ra",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "points",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "rebounds",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "assists",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "threes",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "turnovers",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "fgm",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "fga",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "minutes",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "fg3a",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "fta",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "ftm",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "pra",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "pr",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "pa",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": true,
+      "brier_no_worse_than_incumbent": true,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  },
+  {
+    "fold": "current",
+    "target": "ra",
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "gates": {
+      "minimum_500_test_rows": false,
+      "minimum_500_calibration_rows": false,
+      "mae_better_than_incumbent": false,
+      "brier_no_worse_than_incumbent": false,
+      "ece_at_most_005": true
+    },
+    "reason": "Both folds fail existing 500-row test/calibration sample requirements; only three current-season test dates; no completed prospective outcomes. Other failed gates recorded individually."
+  }
+]

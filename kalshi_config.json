@@ -1,0 +1,12 @@
+{
+  "attempts": 3,
+  "timeout_seconds": 20,
+  "request_delay_seconds": 0.12,
+  "max_pages": 200,
+  "max_quote_age_seconds": 300,
+  "minimum_raw_edge": 0.10,
+  "policy_status": "PRELIMINARY_NOT_VALIDATED",
+  "max_model_age_seconds": 900,
+  "minimum_model_probability": null,
+  "maximum_ece": null
+}

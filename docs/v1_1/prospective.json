@@ -1,0 +1,15 @@
+{
+  "settlement": {
+    "added": 0,
+    "skipped": {
+      "GAME_NOT_VERIFIED_FINAL": 19,
+      "INVALID_OR_NO_PROJECTION": 4
+    },
+    "production_predictions_modified": false
+  },
+  "monitoring": {
+    "settled_predictions": 0,
+    "reason": "No eligible completed prospective predictions yet",
+    "groups": []
+  }
+}

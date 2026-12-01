@@ -1,0 +1,674 @@
+[
+  {
+    "target": "margin",
+    "fit_end": "2024-04-20",
+    "predict_start": "2024-04-21",
+    "predict_end": "2024-10-17"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2024-06-17",
+    "predict_start": "2024-10-18",
+    "predict_end": "2025-04-15"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2025-04-15",
+    "predict_start": "2025-04-16",
+    "predict_end": "2025-10-12"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2025-06-22",
+    "predict_start": "2025-10-13",
+    "predict_end": "2026-04-10"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2026-04-10",
+    "predict_start": "2026-04-11",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-04-15"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2026-04-15",
+    "predict_start": "2026-04-16",
+    "predict_end": "2026-06-13"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2024-04-20",
+    "predict_start": "2024-04-21",
+    "predict_end": "2024-10-17"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2024-06-17",
+    "predict_start": "2024-10-18",
+    "predict_end": "2025-04-15"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2025-04-15",
+    "predict_start": "2025-04-16",
+    "predict_end": "2025-10-12"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2025-06-22",
+    "predict_start": "2025-10-13",
+    "predict_end": "2026-04-10"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2026-04-10",
+    "predict_start": "2026-04-11",
+    "predict_end": "2026-10-07"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2026-06-13",
+    "predict_start": "2026-10-08",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "margin",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_minutes",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_usage_percentage",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_possessions",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_fga",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_fg3a",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_fta",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_fg_pct",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_three_pct",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2024-05-28",
+    "predict_start": "2024-05-30",
+    "predict_end": "2024-11-25"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2024-11-25",
+    "predict_start": "2024-11-26",
+    "predict_end": "2025-05-24"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2025-05-24",
+    "predict_start": "2025-05-25",
+    "predict_end": "2025-11-20"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2025-11-20",
+    "predict_start": "2025-11-21",
+    "predict_end": "2026-05-19"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2026-05-19",
+    "predict_start": "2026-05-20",
+    "predict_end": "2026-10-26"
+  },
+  {
+    "target": "target_ft_pct",
+    "fit_end": "2026-10-26",
+    "predict_start": "2026-10-27",
+    "predict_end": "2026-11-11"
+  }
+]

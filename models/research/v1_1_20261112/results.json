@@ -1,0 +1,7053 @@
+[
+  {
+    "fold": "historical",
+    "target": "points",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "points": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 4.415182989660282,
+      "rmse": 5.789162698046283,
+      "r2": 0.5781272168408054
+    },
+    "challenger_metrics": {
+      "mae": 4.312780467000913,
+      "rmse": 5.73480219906316,
+      "r2": 0.5860128280176187
+    },
+    "incumbent_probability": {
+      "brier": 0.11220397781838422,
+      "log_loss": 0.3527346810244991,
+      "accuracy": 0.8397212543554007,
+      "ece": 0.022604696291111927,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 371,
+          "predicted": 0.046042301906019815,
+          "actual": 0.04582210242587601
+        },
+        {
+          "lower": 0.1,
+          "n": 154,
+          "predicted": 0.1539665147385849,
+          "actual": 0.12337662337662338
+        },
+        {
+          "lower": 0.2,
+          "n": 175,
+          "predicted": 0.23747586188022232,
+          "actual": 0.25142857142857145
+        },
+        {
+          "lower": 0.3,
+          "n": 156,
+          "predicted": 0.3548032275065495,
+          "actual": 0.41025641025641024
+        },
+        {
+          "lower": 0.4,
+          "n": 70,
+          "predicted": 0.4148279059619265,
+          "actual": 0.4142857142857143
+        },
+        {
+          "lower": 0.5,
+          "n": 219,
+          "predicted": 0.5292700474147533,
+          "actual": 0.547945205479452
+        },
+        {
+          "lower": 0.6,
+          "n": 200,
+          "predicted": 0.6336899646856121,
+          "actual": 0.695
+        },
+        {
+          "lower": 0.7,
+          "n": 169,
+          "predicted": 0.7530320136514448,
+          "actual": 0.7869822485207101
+        },
+        {
+          "lower": 0.8,
+          "n": 280,
+          "predicted": 0.8592209338399114,
+          "actual": 0.8892857142857142
+        },
+        {
+          "lower": 0.9,
+          "n": 789,
+          "predicted": 0.9671008564651264,
+          "actual": 0.982256020278834
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11293908977293814,
+      "log_loss": 0.3577194297755287,
+      "accuracy": 0.8401084010840109,
+      "ece": 0.013370309502545377,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 360,
+          "predicted": 0.02810351635079896,
+          "actual": 0.04722222222222222
+        },
+        {
+          "lower": 0.1,
+          "n": 165,
+          "predicted": 0.13036856533658242,
+          "actual": 0.12727272727272726
+        },
+        {
+          "lower": 0.2,
+          "n": 201,
+          "predicted": 0.22727272727272724,
+          "actual": 0.25870646766169153
+        },
+        {
+          "lower": 0.3,
+          "n": 67,
+          "predicted": 0.37503658179689786,
+          "actual": 0.44776119402985076
+        },
+        {
+          "lower": 0.4,
+          "n": 146,
+          "predicted": 0.4152102031176192,
+          "actual": 0.4041095890410959
+        },
+        {
+          "lower": 0.5,
+          "n": 84,
+          "predicted": 0.5813953488372094,
+          "actual": 0.5595238095238095
+        },
+        {
+          "lower": 0.6,
+          "n": 231,
+          "predicted": 0.6099138956281812,
+          "actual": 0.6277056277056277
+        },
+        {
+          "lower": 0.7,
+          "n": 303,
+          "predicted": 0.7766990291262136,
+          "actual": 0.7755775577557755
+        },
+        {
+          "lower": 0.8,
+          "n": 148,
+          "predicted": 0.8952301292726824,
+          "actual": 0.8581081081081081
+        },
+        {
+          "lower": 0.9,
+          "n": 878,
+          "predicted": 0.9720392059361632,
+          "actual": 0.9749430523917996
+        }
+      ],
+      "interval_80_coverage": 0.7886178861788617
+    },
+    "mae_delta": -0.10240252265936967,
+    "brier_delta": 0.0007351119545539186,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "rebounds",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "pace",
+    "components": {
+      "rebounds": "pace"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.772310174979155,
+      "rmse": 2.3715885016938665,
+      "r2": 0.5358683943619656
+    },
+    "challenger_metrics": {
+      "mae": 1.742993638904256,
+      "rmse": 2.317212193650332,
+      "r2": 0.5569078239449504
+    },
+    "incumbent_probability": {
+      "brier": 0.11587798398489704,
+      "log_loss": 0.3645262999311455,
+      "accuracy": 0.8381726674409601,
+      "ece": 0.02608368279614558,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 248,
+          "predicted": 0.031753534101882544,
+          "actual": 0.04435483870967742
+        },
+        {
+          "lower": 0.1,
+          "n": 269,
+          "predicted": 0.1479961995397657,
+          "actual": 0.11895910780669144
+        },
+        {
+          "lower": 0.2,
+          "n": 167,
+          "predicted": 0.2465183757521112,
+          "actual": 0.2275449101796407
+        },
+        {
+          "lower": 0.3,
+          "n": 115,
+          "predicted": 0.3390780233323079,
+          "actual": 0.2608695652173913
+        },
+        {
+          "lower": 0.4,
+          "n": 141,
+          "predicted": 0.4410240332350919,
+          "actual": 0.46808510638297873
+        },
+        {
+          "lower": 0.5,
+          "n": 144,
+          "predicted": 0.5333081134863902,
+          "actual": 0.5902777777777778
+        },
+        {
+          "lower": 0.6,
+          "n": 271,
+          "predicted": 0.6516680776333853,
+          "actual": 0.6605166051660517
+        },
+        {
+          "lower": 0.7,
+          "n": 284,
+          "predicted": 0.7711402241779298,
+          "actual": 0.8133802816901409
+        },
+        {
+          "lower": 0.8,
+          "n": 289,
+          "predicted": 0.8785786962892028,
+          "actual": 0.8927335640138409
+        },
+        {
+          "lower": 0.9,
+          "n": 655,
+          "predicted": 0.9698146824875677,
+          "actual": 0.9908396946564886
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11940624290078963,
+      "log_loss": 0.3727994076557015,
+      "accuracy": 0.8222996515679443,
+      "ece": 0.03345568129782987,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 45,
+          "predicted": 0.0028816139917695474,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 349,
+          "predicted": 0.13429147526568727,
+          "actual": 0.06876790830945559
+        },
+        {
+          "lower": 0.2,
+          "n": 322,
+          "predicted": 0.2534705849440338,
+          "actual": 0.2204968944099379
+        },
+        {
+          "lower": 0.3,
+          "n": 43,
+          "predicted": 0.3583780560524747,
+          "actual": 0.27906976744186046
+        },
+        {
+          "lower": 0.5,
+          "n": 240,
+          "predicted": 0.502991452991453,
+          "actual": 0.4583333333333333
+        },
+        {
+          "lower": 0.6,
+          "n": 160,
+          "predicted": 0.656487341772152,
+          "actual": 0.5375
+        },
+        {
+          "lower": 0.7,
+          "n": 342,
+          "predicted": 0.7729945867288854,
+          "actual": 0.7280701754385965
+        },
+        {
+          "lower": 0.8,
+          "n": 117,
+          "predicted": 0.8561143044605682,
+          "actual": 0.8632478632478633
+        },
+        {
+          "lower": 0.9,
+          "n": 965,
+          "predicted": 0.9631462633075849,
+          "actual": 0.9595854922279793
+        }
+      ],
+      "interval_80_coverage": 0.8102981029810298
+    },
+    "mae_delta": -0.029316536074899036,
+    "brier_delta": 0.0035282589158925903,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "assists",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "full",
+    "components": {
+      "assists": "full"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "def_allowed_assists_10",
+      "def_allowed_fg3a_10",
+      "def_allowed_fga_10",
+      "def_allowed_rebounds_10",
+      "def_allowed_turnovers_10",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "lineup_prior_on_minutes_10",
+      "lineup_prior_on_off_net_10",
+      "matchup_fga_per_min",
+      "matchup_points_per_min",
+      "matchup_turnovers_per_min",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_allowed_last10",
+      "opponent_allowed_last20",
+      "opponent_allowed_last5",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "pred_blowout",
+      "pred_game_margin",
+      "pred_minutes",
+      "pred_possessions",
+      "pred_usage_percentage",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "tracking_drive_fga_10",
+      "tracking_drives_10",
+      "tracking_passes_made_10",
+      "tracking_potential_ast_10",
+      "tracking_time_of_poss_10",
+      "tracking_touches_10",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.1877167512444529,
+      "rmse": 1.5892519048852696,
+      "r2": 0.5519482863568984
+    },
+    "challenger_metrics": {
+      "mae": 1.156348686948107,
+      "rmse": 1.5598004993780623,
+      "r2": 0.5684006604049443
+    },
+    "incumbent_probability": {
+      "brier": 0.10603422218077146,
+      "log_loss": 0.3286994046270646,
+      "accuracy": 0.8446251129177959,
+      "ece": 0.011278653034954374,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 193,
+          "predicted": 0.04075500842107669,
+          "actual": 0.031088082901554404
+        },
+        {
+          "lower": 0.1,
+          "n": 115,
+          "predicted": 0.1322250358352191,
+          "actual": 0.13043478260869565
+        },
+        {
+          "lower": 0.2,
+          "n": 172,
+          "predicted": 0.25500218470199626,
+          "actual": 0.22674418604651161
+        },
+        {
+          "lower": 0.3,
+          "n": 76,
+          "predicted": 0.3681793395544541,
+          "actual": 0.3684210526315789
+        },
+        {
+          "lower": 0.4,
+          "n": 127,
+          "predicted": 0.4556610110506926,
+          "actual": 0.48031496062992124
+        },
+        {
+          "lower": 0.5,
+          "n": 86,
+          "predicted": 0.5533871001318013,
+          "actual": 0.5465116279069767
+        },
+        {
+          "lower": 0.6,
+          "n": 168,
+          "predicted": 0.6244414805050833,
+          "actual": 0.6428571428571429
+        },
+        {
+          "lower": 0.7,
+          "n": 168,
+          "predicted": 0.762622420742989,
+          "actual": 0.7142857142857143
+        },
+        {
+          "lower": 0.8,
+          "n": 192,
+          "predicted": 0.844993541854647,
+          "actual": 0.8489583333333334
+        },
+        {
+          "lower": 0.9,
+          "n": 917,
+          "predicted": 0.9767474198705636,
+          "actual": 0.9792802617230099
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10774309987409998,
+      "log_loss": 0.3494038430572426,
+      "accuracy": 0.8459801264679313,
+      "ece": 0.026432823226924387,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 198,
+          "predicted": 0.012680693423597678,
+          "actual": 0.03535353535353535
+        },
+        {
+          "lower": 0.1,
+          "n": 130,
+          "predicted": 0.10885682862133661,
+          "actual": 0.14615384615384616
+        },
+        {
+          "lower": 0.3,
+          "n": 203,
+          "predicted": 0.31012658227848094,
+          "actual": 0.24630541871921183
+        },
+        {
+          "lower": 0.4,
+          "n": 29,
+          "predicted": 0.4265292760491364,
+          "actual": 0.3448275862068966
+        },
+        {
+          "lower": 0.5,
+          "n": 111,
+          "predicted": 0.5538461538461537,
+          "actual": 0.4774774774774775
+        },
+        {
+          "lower": 0.6,
+          "n": 187,
+          "predicted": 0.6453900709219856,
+          "actual": 0.5935828877005348
+        },
+        {
+          "lower": 0.7,
+          "n": 229,
+          "predicted": 0.7631004366812227,
+          "actual": 0.7161572052401747
+        },
+        {
+          "lower": 0.8,
+          "n": 311,
+          "predicted": 0.8646509124215535,
+          "actual": 0.8585209003215434
+        },
+        {
+          "lower": 0.9,
+          "n": 816,
+          "predicted": 0.9815709677295802,
+          "actual": 0.9852941176470589
+        }
+      ],
+      "interval_80_coverage": 0.8130081300813008
+    },
+    "mae_delta": -0.031368064296345866,
+    "brier_delta": 0.0017088776933285171,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "threes",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "threes": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 0.8942911268583019,
+      "rmse": 1.2245156470007756,
+      "r2": 0.24018602218168428
+    },
+    "challenger_metrics": {
+      "mae": 0.887778005978229,
+      "rmse": 1.2245398201689053,
+      "r2": 0.2401560229042219
+    },
+    "incumbent_probability": {
+      "brier": 0.1260642704580135,
+      "log_loss": 0.3843453388592153,
+      "accuracy": 0.8136856368563685,
+      "ece": 0.023889933573756936,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 2,
+          "predicted": 0.06935817805383022,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 99,
+          "predicted": 0.1529196139081895,
+          "actual": 0.15151515151515152
+        },
+        {
+          "lower": 0.2,
+          "n": 59,
+          "predicted": 0.27147175189058526,
+          "actual": 0.3220338983050847
+        },
+        {
+          "lower": 0.3,
+          "n": 117,
+          "predicted": 0.3544312402659618,
+          "actual": 0.3076923076923077
+        },
+        {
+          "lower": 0.4,
+          "n": 61,
+          "predicted": 0.45822204445003006,
+          "actual": 0.5737704918032787
+        },
+        {
+          "lower": 0.5,
+          "n": 93,
+          "predicted": 0.526905961723847,
+          "actual": 0.5806451612903226
+        },
+        {
+          "lower": 0.6,
+          "n": 142,
+          "predicted": 0.6748724727749574,
+          "actual": 0.6267605633802817
+        },
+        {
+          "lower": 0.7,
+          "n": 147,
+          "predicted": 0.7564313688656868,
+          "actual": 0.7346938775510204
+        },
+        {
+          "lower": 0.8,
+          "n": 123,
+          "predicted": 0.8624754064633079,
+          "actual": 0.8536585365853658
+        },
+        {
+          "lower": 0.9,
+          "n": 633,
+          "predicted": 0.9721551088021432,
+          "actual": 0.966824644549763
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12857677329778863,
+      "log_loss": 0.44473891947105626,
+      "accuracy": 0.8197831978319783,
+      "ece": 0.02066549839801724,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 54,
+          "predicted": 9.999999999999995e-07,
+          "actual": 0.09259259259259259
+        },
+        {
+          "lower": 0.2,
+          "n": 151,
+          "predicted": 0.27626725899112875,
+          "actual": 0.2913907284768212
+        },
+        {
+          "lower": 0.3,
+          "n": 50,
+          "predicted": 0.34285714285714286,
+          "actual": 0.32
+        },
+        {
+          "lower": 0.4,
+          "n": 48,
+          "predicted": 0.4523809523809524,
+          "actual": 0.375
+        },
+        {
+          "lower": 0.5,
+          "n": 74,
+          "predicted": 0.5570382882882883,
+          "actual": 0.5945945945945946
+        },
+        {
+          "lower": 0.6,
+          "n": 193,
+          "predicted": 0.6347172647604428,
+          "actual": 0.616580310880829
+        },
+        {
+          "lower": 0.7,
+          "n": 15,
+          "predicted": 0.75,
+          "actual": 0.7333333333333333
+        },
+        {
+          "lower": 0.8,
+          "n": 322,
+          "predicted": 0.8565457322613514,
+          "actual": 0.8229813664596274
+        },
+        {
+          "lower": 0.9,
+          "n": 569,
+          "predicted": 0.9701655858214477,
+          "actual": 0.968365553602812
+        }
+      ],
+      "interval_80_coverage": 0.7913279132791328
+    },
+    "mae_delta": -0.006513120880072942,
+    "brier_delta": 0.002512502839775138,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "turnovers",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "blowout",
+    "components": {
+      "turnovers": "blowout"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "pred_blowout",
+      "pred_game_margin",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 0.9008834427496436,
+      "rmse": 1.2297492075015566,
+      "r2": 0.3569408169734064
+    },
+    "challenger_metrics": {
+      "mae": 0.9119964282541834,
+      "rmse": 1.2239256759237676,
+      "r2": 0.3630168663411162
+    },
+    "incumbent_probability": {
+      "brier": 0.12771751173945317,
+      "log_loss": 0.38975202092232175,
+      "accuracy": 0.8116531165311653,
+      "ece": 0.013872536569319222,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 27,
+          "predicted": 0.0441545156731015,
+          "actual": 0.07407407407407407
+        },
+        {
+          "lower": 0.1,
+          "n": 99,
+          "predicted": 0.14608987443205365,
+          "actual": 0.1717171717171717
+        },
+        {
+          "lower": 0.2,
+          "n": 75,
+          "predicted": 0.27382525729685064,
+          "actual": 0.28
+        },
+        {
+          "lower": 0.3,
+          "n": 53,
+          "predicted": 0.3608532486898816,
+          "actual": 0.39622641509433965
+        },
+        {
+          "lower": 0.4,
+          "n": 47,
+          "predicted": 0.4266441821247893,
+          "actual": 0.3829787234042553
+        },
+        {
+          "lower": 0.5,
+          "n": 111,
+          "predicted": 0.5309112875822913,
+          "actual": 0.5045045045045045
+        },
+        {
+          "lower": 0.6,
+          "n": 130,
+          "predicted": 0.6397641367253437,
+          "actual": 0.6307692307692307
+        },
+        {
+          "lower": 0.7,
+          "n": 154,
+          "predicted": 0.7249522576352371,
+          "actual": 0.6883116883116883
+        },
+        {
+          "lower": 0.8,
+          "n": 167,
+          "predicted": 0.849332769130997,
+          "actual": 0.8323353293413174
+        },
+        {
+          "lower": 0.9,
+          "n": 613,
+          "predicted": 0.9676330547627938,
+          "actual": 0.967373572593801
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.13369170599396762,
+      "log_loss": 0.4274013507569843,
+      "accuracy": 0.8123306233062331,
+      "ece": 0.03863590907510661,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 98,
+          "predicted": 0.05852929649595687,
+          "actual": 0.15306122448979592
+        },
+        {
+          "lower": 0.1,
+          "n": 2,
+          "predicted": 0.14884696016771487,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 148,
+          "predicted": 0.2657221010879548,
+          "actual": 0.2972972972972973
+        },
+        {
+          "lower": 0.3,
+          "n": 1,
+          "predicted": 0.3433689024390244,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.4,
+          "n": 37,
+          "predicted": 0.41558933933933934,
+          "actual": 0.32432432432432434
+        },
+        {
+          "lower": 0.5,
+          "n": 1,
+          "predicted": 0.5790277777777778,
+          "actual": 1.0
+        },
+        {
+          "lower": 0.6,
+          "n": 358,
+          "predicted": 0.657977673492025,
+          "actual": 0.6201117318435754
+        },
+        {
+          "lower": 0.8,
+          "n": 55,
+          "predicted": 0.869090909090909,
+          "actual": 0.6909090909090909
+        },
+        {
+          "lower": 0.9,
+          "n": 776,
+          "predicted": 0.9514104331208522,
+          "actual": 0.9317010309278351
+        }
+      ],
+      "interval_80_coverage": 0.7886178861788617
+    },
+    "mae_delta": 0.011112985504539763,
+    "brier_delta": 0.005974194254514453,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "fgm",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "fgm": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.685777040915166,
+      "rmse": 2.211954236134098,
+      "r2": 0.5122796905866123
+    },
+    "challenger_metrics": {
+      "mae": 1.6261265465353436,
+      "rmse": 2.1715327935276565,
+      "r2": 0.5299421062293794
+    },
+    "incumbent_probability": {
+      "brier": 0.11753681554683632,
+      "log_loss": 0.37091918575802224,
+      "accuracy": 0.8339140534262486,
+      "ece": 0.034532614861528914,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 244,
+          "predicted": 0.04529268407285643,
+          "actual": 0.0860655737704918
+        },
+        {
+          "lower": 0.1,
+          "n": 207,
+          "predicted": 0.15322582845190527,
+          "actual": 0.2028985507246377
+        },
+        {
+          "lower": 0.2,
+          "n": 155,
+          "predicted": 0.2593531301023545,
+          "actual": 0.27741935483870966
+        },
+        {
+          "lower": 0.3,
+          "n": 60,
+          "predicted": 0.3218906073781003,
+          "actual": 0.38333333333333336
+        },
+        {
+          "lower": 0.4,
+          "n": 224,
+          "predicted": 0.43961467248792463,
+          "actual": 0.45982142857142855
+        },
+        {
+          "lower": 0.5,
+          "n": 146,
+          "predicted": 0.5553373567649589,
+          "actual": 0.589041095890411
+        },
+        {
+          "lower": 0.6,
+          "n": 278,
+          "predicted": 0.6825606980601804,
+          "actual": 0.7553956834532374
+        },
+        {
+          "lower": 0.7,
+          "n": 170,
+          "predicted": 0.7827986044144435,
+          "actual": 0.8176470588235294
+        },
+        {
+          "lower": 0.8,
+          "n": 348,
+          "predicted": 0.8700561608205046,
+          "actual": 0.9224137931034483
+        },
+        {
+          "lower": 0.9,
+          "n": 750,
+          "predicted": 0.9738130683987976,
+          "actual": 0.9853333333333333
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11851230756207992,
+      "log_loss": 0.3784166154456516,
+      "accuracy": 0.8381726674409601,
+      "ece": 0.025035650336331105,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 324,
+          "predicted": 0.03434806668094114,
+          "actual": 0.10185185185185185
+        },
+        {
+          "lower": 0.1,
+          "n": 148,
+          "predicted": 0.13489731967992838,
+          "actual": 0.20945945945945946
+        },
+        {
+          "lower": 0.2,
+          "n": 41,
+          "predicted": 0.2845402211786093,
+          "actual": 0.2682926829268293
+        },
+        {
+          "lower": 0.3,
+          "n": 167,
+          "predicted": 0.33057851239669417,
+          "actual": 0.3652694610778443
+        },
+        {
+          "lower": 0.4,
+          "n": 179,
+          "predicted": 0.4641397100603916,
+          "actual": 0.41899441340782123
+        },
+        {
+          "lower": 0.5,
+          "n": 120,
+          "predicted": 0.5708978328173375,
+          "actual": 0.625
+        },
+        {
+          "lower": 0.6,
+          "n": 3,
+          "predicted": 0.6438426162493625,
+          "actual": 0.6666666666666666
+        },
+        {
+          "lower": 0.7,
+          "n": 319,
+          "predicted": 0.7088556766516096,
+          "actual": 0.7335423197492164
+        },
+        {
+          "lower": 0.8,
+          "n": 261,
+          "predicted": 0.845561902075547,
+          "actual": 0.842911877394636
+        },
+        {
+          "lower": 0.9,
+          "n": 1021,
+          "predicted": 0.9677695282410251,
+          "actual": 0.9657198824681684
+        }
+      ],
+      "interval_80_coverage": 0.7560975609756098
+    },
+    "mae_delta": -0.059650494379822394,
+    "brier_delta": 0.0009754920152436064,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "fga",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "decay_365",
+    "components": {
+      "fga": "decay_365"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 2.736782501045243,
+      "rmse": 3.6559527773058993,
+      "r2": 0.6673221790892541
+    },
+    "challenger_metrics": {
+      "mae": 2.689352071567204,
+      "rmse": 3.6421432580032276,
+      "r2": 0.6698306601623643
+    },
+    "incumbent_probability": {
+      "brier": 0.1019931747551249,
+      "log_loss": 0.3339832784601349,
+      "accuracy": 0.8548199767711963,
+      "ece": 0.01668693049484797,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 464,
+          "predicted": 0.038090185016492736,
+          "actual": 0.04310344827586207
+        },
+        {
+          "lower": 0.1,
+          "n": 123,
+          "predicted": 0.1587609253305675,
+          "actual": 0.2032520325203252
+        },
+        {
+          "lower": 0.2,
+          "n": 143,
+          "predicted": 0.24450709752766392,
+          "actual": 0.21678321678321677
+        },
+        {
+          "lower": 0.3,
+          "n": 107,
+          "predicted": 0.34773307867920916,
+          "actual": 0.411214953271028
+        },
+        {
+          "lower": 0.4,
+          "n": 152,
+          "predicted": 0.4641151610844704,
+          "actual": 0.4407894736842105
+        },
+        {
+          "lower": 0.5,
+          "n": 117,
+          "predicted": 0.5510120289067659,
+          "actual": 0.5641025641025641
+        },
+        {
+          "lower": 0.6,
+          "n": 135,
+          "predicted": 0.651858376115862,
+          "actual": 0.6296296296296297
+        },
+        {
+          "lower": 0.7,
+          "n": 166,
+          "predicted": 0.7462444742158392,
+          "actual": 0.7891566265060241
+        },
+        {
+          "lower": 0.8,
+          "n": 236,
+          "predicted": 0.8618103046143017,
+          "actual": 0.8940677966101694
+        },
+        {
+          "lower": 0.9,
+          "n": 940,
+          "predicted": 0.9731197258873824,
+          "actual": 0.9712765957446808
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.1024563037460646,
+      "log_loss": 0.330281100568885,
+      "accuracy": 0.8571428571428571,
+      "ece": 0.02530741486756807,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 457,
+          "predicted": 0.0366160265485666,
+          "actual": 0.04157549234135667
+        },
+        {
+          "lower": 0.1,
+          "n": 169,
+          "predicted": 0.15403636061820658,
+          "actual": 0.17751479289940827
+        },
+        {
+          "lower": 0.2,
+          "n": 87,
+          "predicted": 0.2099710634193392,
+          "actual": 0.25287356321839083
+        },
+        {
+          "lower": 0.3,
+          "n": 41,
+          "predicted": 0.37999293036408627,
+          "actual": 0.3170731707317073
+        },
+        {
+          "lower": 0.4,
+          "n": 167,
+          "predicted": 0.44448642821309253,
+          "actual": 0.39520958083832336
+        },
+        {
+          "lower": 0.5,
+          "n": 112,
+          "predicted": 0.5222222222222223,
+          "actual": 0.5357142857142857
+        },
+        {
+          "lower": 0.6,
+          "n": 132,
+          "predicted": 0.6563329143974306,
+          "actual": 0.6212121212121212
+        },
+        {
+          "lower": 0.7,
+          "n": 167,
+          "predicted": 0.7665502328675979,
+          "actual": 0.7005988023952096
+        },
+        {
+          "lower": 0.8,
+          "n": 89,
+          "predicted": 0.8802714139792792,
+          "actual": 0.797752808988764
+        },
+        {
+          "lower": 0.9,
+          "n": 1162,
+          "predicted": 0.9751188984478933,
+          "actual": 0.9578313253012049
+        }
+      ],
+      "interval_80_coverage": 0.7696476964769647
+    },
+    "mae_delta": -0.04743042947803877,
+    "brier_delta": 0.0004631289909396985,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "minutes",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "minutes",
+    "components": {
+      "minutes": "minutes"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "pred_minutes",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 4.881240581004651,
+      "rmse": 6.2602651081710805,
+      "r2": 0.7563733552035754
+    },
+    "challenger_metrics": {
+      "mae": 4.842633677858411,
+      "rmse": 6.268845252006112,
+      "r2": 0.7557050818614915
+    },
+    "incumbent_probability": {
+      "brier": 0.09178774661953866,
+      "log_loss": 0.2880465089708496,
+      "accuracy": 0.8683701122725513,
+      "ece": 0.015578133846108956,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 526,
+          "predicted": 0.02188110245883805,
+          "actual": 0.02091254752851711
+        },
+        {
+          "lower": 0.1,
+          "n": 198,
+          "predicted": 0.13937276290546544,
+          "actual": 0.15151515151515152
+        },
+        {
+          "lower": 0.2,
+          "n": 121,
+          "predicted": 0.2466483170963799,
+          "actual": 0.30578512396694213
+        },
+        {
+          "lower": 0.3,
+          "n": 124,
+          "predicted": 0.3535430764651628,
+          "actual": 0.3790322580645161
+        },
+        {
+          "lower": 0.4,
+          "n": 48,
+          "predicted": 0.42567745565369813,
+          "actual": 0.3958333333333333
+        },
+        {
+          "lower": 0.5,
+          "n": 195,
+          "predicted": 0.5643328861816195,
+          "actual": 0.6102564102564103
+        },
+        {
+          "lower": 0.6,
+          "n": 87,
+          "predicted": 0.6651036297981863,
+          "actual": 0.5632183908045977
+        },
+        {
+          "lower": 0.7,
+          "n": 92,
+          "predicted": 0.7643659229541396,
+          "actual": 0.717391304347826
+        },
+        {
+          "lower": 0.8,
+          "n": 197,
+          "predicted": 0.8436376790740323,
+          "actual": 0.8375634517766497
+        },
+        {
+          "lower": 0.9,
+          "n": 995,
+          "predicted": 0.9781291921497546,
+          "actual": 0.9758793969849247
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.09343663727754152,
+      "log_loss": 0.3021824795063725,
+      "accuracy": 0.8656600851722803,
+      "ece": 0.02268231585487458,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 503,
+          "predicted": 0.019183393173100145,
+          "actual": 0.017892644135188866
+        },
+        {
+          "lower": 0.1,
+          "n": 99,
+          "predicted": 0.1428571428571428,
+          "actual": 0.1111111111111111
+        },
+        {
+          "lower": 0.2,
+          "n": 199,
+          "predicted": 0.24571114878112046,
+          "actual": 0.19597989949748743
+        },
+        {
+          "lower": 0.3,
+          "n": 16,
+          "predicted": 0.3157894736842105,
+          "actual": 0.4375
+        },
+        {
+          "lower": 0.4,
+          "n": 207,
+          "predicted": 0.3999999999999999,
+          "actual": 0.4106280193236715
+        },
+        {
+          "lower": 0.5,
+          "n": 65,
+          "predicted": 0.5517241379310346,
+          "actual": 0.46153846153846156
+        },
+        {
+          "lower": 0.6,
+          "n": 167,
+          "predicted": 0.6421704056438913,
+          "actual": 0.6586826347305389
+        },
+        {
+          "lower": 0.7,
+          "n": 105,
+          "predicted": 0.7205882352941176,
+          "actual": 0.6476190476190476
+        },
+        {
+          "lower": 0.8,
+          "n": 228,
+          "predicted": 0.8860183533542768,
+          "actual": 0.8201754385964912
+        },
+        {
+          "lower": 0.9,
+          "n": 991,
+          "predicted": 0.9863358934632432,
+          "actual": 0.9767911200807265
+        }
+      ],
+      "interval_80_coverage": 0.7831978319783198
+    },
+    "mae_delta": -0.03860690314623927,
+    "brier_delta": 0.0016488906580028606,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "fg3a",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "minutes",
+    "components": {
+      "fg3a": "minutes"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "pred_minutes",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.5168191481494395,
+      "rmse": 2.072567190551275,
+      "r2": 0.5027567954134042
+    },
+    "challenger_metrics": {
+      "mae": 1.528583013758081,
+      "rmse": 2.0713462882205667,
+      "r2": 0.503342452254889
+    },
+    "incumbent_probability": {
+      "brier": 0.1159030687829661,
+      "log_loss": 0.3672499623312,
+      "accuracy": 0.8339140534262486,
+      "ece": 0.017079304351340235,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 380,
+          "predicted": 0.04590960370008064,
+          "actual": 0.031578947368421054
+        },
+        {
+          "lower": 0.1,
+          "n": 213,
+          "predicted": 0.1518904245082582,
+          "actual": 0.10328638497652583
+        },
+        {
+          "lower": 0.2,
+          "n": 181,
+          "predicted": 0.23905051658901758,
+          "actual": 0.2154696132596685
+        },
+        {
+          "lower": 0.3,
+          "n": 188,
+          "predicted": 0.3518695875062967,
+          "actual": 0.3404255319148936
+        },
+        {
+          "lower": 0.4,
+          "n": 89,
+          "predicted": 0.4472403138660402,
+          "actual": 0.449438202247191
+        },
+        {
+          "lower": 0.5,
+          "n": 130,
+          "predicted": 0.5378312514735121,
+          "actual": 0.46153846153846156
+        },
+        {
+          "lower": 0.6,
+          "n": 45,
+          "predicted": 0.6301184635634798,
+          "actual": 0.5555555555555556
+        },
+        {
+          "lower": 0.7,
+          "n": 264,
+          "predicted": 0.7468167629908462,
+          "actual": 0.7462121212121212
+        },
+        {
+          "lower": 0.8,
+          "n": 284,
+          "predicted": 0.8652478789487026,
+          "actual": 0.852112676056338
+        },
+        {
+          "lower": 0.9,
+          "n": 750,
+          "predicted": 0.9660518382541009,
+          "actual": 0.96
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11813442784949625,
+      "log_loss": 0.3973917044503347,
+      "accuracy": 0.832365466511808,
+      "ece": 0.04058552976415918,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 360,
+          "predicted": 0.024095481734006732,
+          "actual": 0.022222222222222223
+        },
+        {
+          "lower": 0.1,
+          "n": 231,
+          "predicted": 0.14029592108770997,
+          "actual": 0.1038961038961039
+        },
+        {
+          "lower": 0.2,
+          "n": 188,
+          "predicted": 0.2413661814109743,
+          "actual": 0.18617021276595744
+        },
+        {
+          "lower": 0.3,
+          "n": 51,
+          "predicted": 0.31395086770340325,
+          "actual": 0.39215686274509803
+        },
+        {
+          "lower": 0.4,
+          "n": 195,
+          "predicted": 0.45207433732023894,
+          "actual": 0.40512820512820513
+        },
+        {
+          "lower": 0.5,
+          "n": 111,
+          "predicted": 0.5262262262262263,
+          "actual": 0.5045045045045045
+        },
+        {
+          "lower": 0.6,
+          "n": 142,
+          "predicted": 0.6902654867256636,
+          "actual": 0.5422535211267606
+        },
+        {
+          "lower": 0.7,
+          "n": 146,
+          "predicted": 0.75,
+          "actual": 0.6986301369863014
+        },
+        {
+          "lower": 0.8,
+          "n": 245,
+          "predicted": 0.8607221153415953,
+          "actual": 0.8040816326530612
+        },
+        {
+          "lower": 0.9,
+          "n": 914,
+          "predicted": 0.969829453031332,
+          "actual": 0.9398249452954048
+        }
+      ],
+      "interval_80_coverage": 0.7696476964769647
+    },
+    "mae_delta": 0.0117638656086414,
+    "brier_delta": 0.0022313590665301447,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "fta",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "fta": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.6059590409767466,
+      "rmse": 2.219996541266075,
+      "r2": 0.5023067225428128
+    },
+    "challenger_metrics": {
+      "mae": 1.6215934396086413,
+      "rmse": 2.2208016924617824,
+      "r2": 0.5019456490037233
+    },
+    "incumbent_probability": {
+      "brier": 0.12688300604498817,
+      "log_loss": 0.3969127601729549,
+      "accuracy": 0.8238482384823849,
+      "ece": 0.04471113147431849,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 59,
+          "predicted": 0.047927756132979345,
+          "actual": 0.03389830508474576
+        },
+        {
+          "lower": 0.1,
+          "n": 58,
+          "predicted": 0.14335349739417416,
+          "actual": 0.034482758620689655
+        },
+        {
+          "lower": 0.2,
+          "n": 176,
+          "predicted": 0.2606090482384646,
+          "actual": 0.1875
+        },
+        {
+          "lower": 0.3,
+          "n": 105,
+          "predicted": 0.3657450985665492,
+          "actual": 0.3238095238095238
+        },
+        {
+          "lower": 0.4,
+          "n": 86,
+          "predicted": 0.45579774734624423,
+          "actual": 0.4186046511627907
+        },
+        {
+          "lower": 0.5,
+          "n": 131,
+          "predicted": 0.5589313042951444,
+          "actual": 0.5267175572519084
+        },
+        {
+          "lower": 0.6,
+          "n": 295,
+          "predicted": 0.6254483607430554,
+          "actual": 0.7152542372881356
+        },
+        {
+          "lower": 0.7,
+          "n": 166,
+          "predicted": 0.7533854363381343,
+          "actual": 0.8132530120481928
+        },
+        {
+          "lower": 0.8,
+          "n": 307,
+          "predicted": 0.8694122213587323,
+          "actual": 0.8957654723127035
+        },
+        {
+          "lower": 0.9,
+          "n": 462,
+          "predicted": 0.9672303832381519,
+          "actual": 0.9805194805194806
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12534014886545256,
+      "log_loss": 0.3955787087533834,
+      "accuracy": 0.8233062330623306,
+      "ece": 0.011048253397421989,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 60,
+          "predicted": 0.05634920634920635,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 171,
+          "predicted": 0.15297790399631686,
+          "actual": 0.12280701754385964
+        },
+        {
+          "lower": 0.2,
+          "n": 118,
+          "predicted": 0.25742574257425743,
+          "actual": 0.2288135593220339
+        },
+        {
+          "lower": 0.4,
+          "n": 184,
+          "predicted": 0.45080067230615795,
+          "actual": 0.45652173913043476
+        },
+        {
+          "lower": 0.5,
+          "n": 13,
+          "predicted": 0.5055384615384615,
+          "actual": 0.5384615384615384
+        },
+        {
+          "lower": 0.6,
+          "n": 287,
+          "predicted": 0.6797491289198605,
+          "actual": 0.6898954703832753
+        },
+        {
+          "lower": 0.7,
+          "n": 271,
+          "predicted": 0.7702204049067518,
+          "actual": 0.7675276752767528
+        },
+        {
+          "lower": 0.8,
+          "n": 22,
+          "predicted": 0.8257575757575757,
+          "actual": 0.8181818181818182
+        },
+        {
+          "lower": 0.9,
+          "n": 719,
+          "predicted": 0.959914524670508,
+          "actual": 0.9554937413073713
+        }
+      ],
+      "interval_80_coverage": 0.8130081300813008
+    },
+    "mae_delta": 0.015634398631894753,
+    "brier_delta": -0.0015428571795356172,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "ftm",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "ftm": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 1.2925442616134495,
+      "rmse": 1.8584207813677522,
+      "r2": 0.5107644128709812
+    },
+    "challenger_metrics": {
+      "mae": 1.2557514866743074,
+      "rmse": 1.8815442803515763,
+      "r2": 0.4985139914243001
+    },
+    "incumbent_probability": {
+      "brier": 0.12191687582623073,
+      "log_loss": 0.38501364654110526,
+      "accuracy": 0.8308943089430895,
+      "ece": 0.04386698293727908,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 43,
+          "predicted": 0.04926579192166463,
+          "actual": 0.046511627906976744
+        },
+        {
+          "lower": 0.1,
+          "n": 40,
+          "predicted": 0.13198794281234835,
+          "actual": 0.075
+        },
+        {
+          "lower": 0.2,
+          "n": 134,
+          "predicted": 0.24271974184617232,
+          "actual": 0.15671641791044777
+        },
+        {
+          "lower": 0.3,
+          "n": 111,
+          "predicted": 0.35648702401401144,
+          "actual": 0.2882882882882883
+        },
+        {
+          "lower": 0.4,
+          "n": 99,
+          "predicted": 0.4655952616674175,
+          "actual": 0.46464646464646464
+        },
+        {
+          "lower": 0.5,
+          "n": 145,
+          "predicted": 0.5281206152422385,
+          "actual": 0.5448275862068965
+        },
+        {
+          "lower": 0.6,
+          "n": 172,
+          "predicted": 0.6150023216621997,
+          "actual": 0.6976744186046512
+        },
+        {
+          "lower": 0.7,
+          "n": 246,
+          "predicted": 0.7433009860501623,
+          "actual": 0.8130081300813008
+        },
+        {
+          "lower": 0.8,
+          "n": 344,
+          "predicted": 0.8509401163838265,
+          "actual": 0.9011627906976745
+        },
+        {
+          "lower": 0.9,
+          "n": 511,
+          "predicted": 0.9642240079911216,
+          "actual": 0.9804305283757339
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12003612958770248,
+      "log_loss": 0.3874357372806324,
+      "accuracy": 0.8319783197831978,
+      "ece": 0.020115001932897753,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 28,
+          "predicted": 1.0000000000000002e-06,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 89,
+          "predicted": 0.1323529411764706,
+          "actual": 0.0449438202247191
+        },
+        {
+          "lower": 0.2,
+          "n": 199,
+          "predicted": 0.2480052592712667,
+          "actual": 0.25125628140703515
+        },
+        {
+          "lower": 0.4,
+          "n": 93,
+          "predicted": 0.4122983870967742,
+          "actual": 0.43010752688172044
+        },
+        {
+          "lower": 0.5,
+          "n": 77,
+          "predicted": 0.5405405405405405,
+          "actual": 0.4805194805194805
+        },
+        {
+          "lower": 0.6,
+          "n": 327,
+          "predicted": 0.6697602612105834,
+          "actual": 0.7033639143730887
+        },
+        {
+          "lower": 0.7,
+          "n": 119,
+          "predicted": 0.7493214677175217,
+          "actual": 0.7899159663865546
+        },
+        {
+          "lower": 0.8,
+          "n": 311,
+          "predicted": 0.8688738636903623,
+          "actual": 0.8842443729903537
+        },
+        {
+          "lower": 0.9,
+          "n": 602,
+          "predicted": 0.9731038961076404,
+          "actual": 0.9700996677740864
+        }
+      ],
+      "interval_80_coverage": 0.7940379403794038
+    },
+    "mae_delta": -0.036792774939142125,
+    "brier_delta": -0.0018807462385282553,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "pra",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "rebounds": "pace",
+      "assists": "full"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "def_allowed_assists_10",
+      "def_allowed_fg3a_10",
+      "def_allowed_fga_10",
+      "def_allowed_rebounds_10",
+      "def_allowed_turnovers_10",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "lineup_prior_on_minutes_10",
+      "lineup_prior_on_off_net_10",
+      "matchup_fga_per_min",
+      "matchup_points_per_min",
+      "matchup_turnovers_per_min",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_allowed_last10",
+      "opponent_allowed_last20",
+      "opponent_allowed_last5",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "pred_blowout",
+      "pred_game_margin",
+      "pred_minutes",
+      "pred_possessions",
+      "pred_usage_percentage",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "tracking_drive_fga_10",
+      "tracking_drives_10",
+      "tracking_passes_made_10",
+      "tracking_potential_ast_10",
+      "tracking_time_of_poss_10",
+      "tracking_touches_10",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 5.652415661347235,
+      "rmse": 7.3513774543624875,
+      "r2": 0.6472479524923532
+    },
+    "challenger_metrics": {
+      "mae": 5.593642155920368,
+      "rmse": 7.230138147389296,
+      "r2": 0.6587872191966189
+    },
+    "incumbent_probability": {
+      "brier": 0.10040996676322438,
+      "log_loss": 0.3186291698743647,
+      "accuracy": 0.8571428571428571,
+      "ece": 0.02132199175881044,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 450,
+          "predicted": 0.03384800717983027,
+          "actual": 0.04
+        },
+        {
+          "lower": 0.1,
+          "n": 188,
+          "predicted": 0.15814030887000946,
+          "actual": 0.14893617021276595
+        },
+        {
+          "lower": 0.2,
+          "n": 125,
+          "predicted": 0.2528041793017714,
+          "actual": 0.28
+        },
+        {
+          "lower": 0.3,
+          "n": 77,
+          "predicted": 0.33722695041250783,
+          "actual": 0.38961038961038963
+        },
+        {
+          "lower": 0.4,
+          "n": 202,
+          "predicted": 0.4410077903365092,
+          "actual": 0.4603960396039604
+        },
+        {
+          "lower": 0.5,
+          "n": 101,
+          "predicted": 0.5562051270144234,
+          "actual": 0.594059405940594
+        },
+        {
+          "lower": 0.6,
+          "n": 185,
+          "predicted": 0.6442730755469809,
+          "actual": 0.7135135135135136
+        },
+        {
+          "lower": 0.7,
+          "n": 107,
+          "predicted": 0.7542746554059884,
+          "actual": 0.7757009345794392
+        },
+        {
+          "lower": 0.8,
+          "n": 286,
+          "predicted": 0.8486368459708277,
+          "actual": 0.8881118881118881
+        },
+        {
+          "lower": 0.9,
+          "n": 862,
+          "predicted": 0.9721447053369208,
+          "actual": 0.9825986078886311
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10126204139292122,
+      "log_loss": 0.31986017435535696,
+      "accuracy": 0.851335656213705,
+      "ece": 0.01940322518214302,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 450,
+          "predicted": 0.03908105732115531,
+          "actual": 0.04
+        },
+        {
+          "lower": 0.1,
+          "n": 114,
+          "predicted": 0.13776939434834173,
+          "actual": 0.17543859649122806
+        },
+        {
+          "lower": 0.2,
+          "n": 191,
+          "predicted": 0.25159145682705897,
+          "actual": 0.18324607329842932
+        },
+        {
+          "lower": 0.4,
+          "n": 290,
+          "predicted": 0.4616526078358671,
+          "actual": 0.4827586206896552
+        },
+        {
+          "lower": 0.5,
+          "n": 11,
+          "predicted": 0.5,
+          "actual": 0.6363636363636364
+        },
+        {
+          "lower": 0.6,
+          "n": 169,
+          "predicted": 0.6509697567389875,
+          "actual": 0.591715976331361
+        },
+        {
+          "lower": 0.7,
+          "n": 90,
+          "predicted": 0.7936507936507937,
+          "actual": 0.7222222222222222
+        },
+        {
+          "lower": 0.8,
+          "n": 344,
+          "predicted": 0.8593258347333775,
+          "actual": 0.8459302325581395
+        },
+        {
+          "lower": 0.9,
+          "n": 924,
+          "predicted": 0.9743663875017345,
+          "actual": 0.9783549783549783
+        }
+      ],
+      "interval_80_coverage": 0.7886178861788617
+    },
+    "mae_delta": -0.05877350542686699,
+    "brier_delta": 0.0008520746296968446,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "pr",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "rebounds": "pace"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 5.25701770827301,
+      "rmse": 6.7789538159713265,
+      "r2": 0.6155214793467577
+    },
+    "challenger_metrics": {
+      "mae": 5.176610779700696,
+      "rmse": 6.684592007232176,
+      "r2": 0.6261507249437726
+    },
+    "incumbent_probability": {
+      "brier": 0.1064274641732741,
+      "log_loss": 0.3357571806541817,
+      "accuracy": 0.8455284552845529,
+      "ece": 0.021356532264907083,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 416,
+          "predicted": 0.040759612372148715,
+          "actual": 0.038461538461538464
+        },
+        {
+          "lower": 0.1,
+          "n": 181,
+          "predicted": 0.14806316017870547,
+          "actual": 0.17679558011049723
+        },
+        {
+          "lower": 0.2,
+          "n": 148,
+          "predicted": 0.25513513905990576,
+          "actual": 0.27702702702702703
+        },
+        {
+          "lower": 0.3,
+          "n": 116,
+          "predicted": 0.3567815741141922,
+          "actual": 0.39655172413793105
+        },
+        {
+          "lower": 0.4,
+          "n": 154,
+          "predicted": 0.45195566374279017,
+          "actual": 0.5
+        },
+        {
+          "lower": 0.5,
+          "n": 116,
+          "predicted": 0.557955961778147,
+          "actual": 0.5948275862068966
+        },
+        {
+          "lower": 0.6,
+          "n": 204,
+          "predicted": 0.6485579555128409,
+          "actual": 0.6715686274509803
+        },
+        {
+          "lower": 0.7,
+          "n": 98,
+          "predicted": 0.7436210578710254,
+          "actual": 0.8163265306122449
+        },
+        {
+          "lower": 0.8,
+          "n": 310,
+          "predicted": 0.8507989521569573,
+          "actual": 0.8741935483870967
+        },
+        {
+          "lower": 0.9,
+          "n": 840,
+          "predicted": 0.9685637561771538,
+          "actual": 0.9809523809523809
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10753341002085538,
+      "log_loss": 0.3401039960065455,
+      "accuracy": 0.8455284552845529,
+      "ece": 0.019591941068541868,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 350,
+          "predicted": 0.043181973296932984,
+          "actual": 0.025714285714285714
+        },
+        {
+          "lower": 0.1,
+          "n": 224,
+          "predicted": 0.12616025607457063,
+          "actual": 0.14732142857142858
+        },
+        {
+          "lower": 0.2,
+          "n": 225,
+          "predicted": 0.27691794358461025,
+          "actual": 0.3022222222222222
+        },
+        {
+          "lower": 0.4,
+          "n": 48,
+          "predicted": 0.41379310344827586,
+          "actual": 0.375
+        },
+        {
+          "lower": 0.5,
+          "n": 194,
+          "predicted": 0.5407768777614139,
+          "actual": 0.4948453608247423
+        },
+        {
+          "lower": 0.6,
+          "n": 190,
+          "predicted": 0.6326358007317759,
+          "actual": 0.6947368421052632
+        },
+        {
+          "lower": 0.7,
+          "n": 120,
+          "predicted": 0.75,
+          "actual": 0.6666666666666666
+        },
+        {
+          "lower": 0.8,
+          "n": 373,
+          "predicted": 0.8378735660189268,
+          "actual": 0.8418230563002681
+        },
+        {
+          "lower": 0.9,
+          "n": 859,
+          "predicted": 0.9813895073413549,
+          "actual": 0.9813736903376019
+        }
+      ],
+      "interval_80_coverage": 0.7831978319783198
+    },
+    "mae_delta": -0.08040692857231413,
+    "brier_delta": 0.00110594584758128,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "pa",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "assists": "full"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "def_allowed_assists_10",
+      "def_allowed_fg3a_10",
+      "def_allowed_fga_10",
+      "def_allowed_rebounds_10",
+      "def_allowed_turnovers_10",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "lineup_prior_on_minutes_10",
+      "lineup_prior_on_off_net_10",
+      "matchup_fga_per_min",
+      "matchup_points_per_min",
+      "matchup_turnovers_per_min",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_allowed_last10",
+      "opponent_allowed_last20",
+      "opponent_allowed_last5",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "pred_blowout",
+      "pred_game_margin",
+      "pred_minutes",
+      "pred_possessions",
+      "pred_usage_percentage",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "tracking_drive_fga_10",
+      "tracking_drives_10",
+      "tracking_passes_made_10",
+      "tracking_potential_ast_10",
+      "tracking_time_of_poss_10",
+      "tracking_touches_10",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 4.808211666234388,
+      "rmse": 6.322931161046812,
+      "r2": 0.6290042906946727
+    },
+    "challenger_metrics": {
+      "mae": 4.691468285302253,
+      "rmse": 6.2365164563920095,
+      "r2": 0.6390756982002378
+    },
+    "incumbent_probability": {
+      "brier": 0.1034347577147132,
+      "log_loss": 0.33215230243398575,
+      "accuracy": 0.8563685636856369,
+      "ece": 0.0234546837679254,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 408,
+          "predicted": 0.03880194635957492,
+          "actual": 0.03676470588235294
+        },
+        {
+          "lower": 0.1,
+          "n": 163,
+          "predicted": 0.15148651036290656,
+          "actual": 0.13496932515337423
+        },
+        {
+          "lower": 0.2,
+          "n": 170,
+          "predicted": 0.2588766446751577,
+          "actual": 0.29411764705882354
+        },
+        {
+          "lower": 0.3,
+          "n": 175,
+          "predicted": 0.364629257535508,
+          "actual": 0.3314285714285714
+        },
+        {
+          "lower": 0.4,
+          "n": 57,
+          "predicted": 0.4768878718535469,
+          "actual": 0.49122807017543857
+        },
+        {
+          "lower": 0.5,
+          "n": 154,
+          "predicted": 0.5317041453257964,
+          "actual": 0.6168831168831169
+        },
+        {
+          "lower": 0.6,
+          "n": 172,
+          "predicted": 0.6287598060853873,
+          "actual": 0.6627906976744186
+        },
+        {
+          "lower": 0.7,
+          "n": 216,
+          "predicted": 0.7680038505190717,
+          "actual": 0.8055555555555556
+        },
+        {
+          "lower": 0.8,
+          "n": 251,
+          "predicted": 0.8654210944815759,
+          "actual": 0.9043824701195219
+        },
+        {
+          "lower": 0.9,
+          "n": 817,
+          "predicted": 0.9723621511086165,
+          "actual": 0.981640146878825
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10373224657726979,
+      "log_loss": 0.33154445309938546,
+      "accuracy": 0.8555942702284166,
+      "ece": 0.009506685407981653,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 417,
+          "predicted": 0.02317119995898299,
+          "actual": 0.03836930455635491
+        },
+        {
+          "lower": 0.1,
+          "n": 197,
+          "predicted": 0.12962629357562896,
+          "actual": 0.16243654822335024
+        },
+        {
+          "lower": 0.2,
+          "n": 84,
+          "predicted": 0.2876948376948377,
+          "actual": 0.27380952380952384
+        },
+        {
+          "lower": 0.3,
+          "n": 247,
+          "predicted": 0.3541105339016148,
+          "actual": 0.3603238866396761
+        },
+        {
+          "lower": 0.6,
+          "n": 391,
+          "predicted": 0.6535438291710348,
+          "actual": 0.6368286445012787
+        },
+        {
+          "lower": 0.8,
+          "n": 246,
+          "predicted": 0.8493625277161863,
+          "actual": 0.8414634146341463
+        },
+        {
+          "lower": 0.9,
+          "n": 1001,
+          "predicted": 0.9686060490603271,
+          "actual": 0.968031968031968
+        }
+      ],
+      "interval_80_coverage": 0.7940379403794038
+    },
+    "mae_delta": -0.11674338093213432,
+    "brier_delta": 0.0002974888625565941,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "historical",
+    "target": "ra",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "rebounds": "pace",
+      "assists": "full"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "def_allowed_assists_10",
+      "def_allowed_fg3a_10",
+      "def_allowed_fga_10",
+      "def_allowed_rebounds_10",
+      "def_allowed_turnovers_10",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "lineup_prior_on_minutes_10",
+      "lineup_prior_on_off_net_10",
+      "matchup_fga_per_min",
+      "matchup_points_per_min",
+      "matchup_turnovers_per_min",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "opponent_allowed_last10",
+      "opponent_allowed_last20",
+      "opponent_allowed_last5",
+      "opponent_pace_last10",
+      "opponent_pace_last20",
+      "opponent_pace_last5",
+      "pace_context",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "pred_blowout",
+      "pred_game_margin",
+      "pred_minutes",
+      "pred_possessions",
+      "pred_usage_percentage",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "team_pace_last10",
+      "team_pace_last20",
+      "team_pace_last5",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "tracking_drive_fga_10",
+      "tracking_drives_10",
+      "tracking_passes_made_10",
+      "tracking_potential_ast_10",
+      "tracking_time_of_poss_10",
+      "tracking_touches_10",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 369,
+    "dates": 17,
+    "incumbent": {
+      "mae": 2.414555749230426,
+      "rmse": 3.1262814257674614,
+      "r2": 0.5771627739282776
+    },
+    "challenger_metrics": {
+      "mae": 2.3893385660940063,
+      "rmse": 3.0638857725076445,
+      "r2": 0.5938726715849069
+    },
+    "incumbent_probability": {
+      "brier": 0.1097121115436161,
+      "log_loss": 0.3438802024779503,
+      "accuracy": 0.8428184281842819,
+      "ece": 0.01405694757746763,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 372,
+          "predicted": 0.0465379413525956,
+          "actual": 0.04032258064516129
+        },
+        {
+          "lower": 0.1,
+          "n": 181,
+          "predicted": 0.1494894325625258,
+          "actual": 0.16574585635359115
+        },
+        {
+          "lower": 0.2,
+          "n": 124,
+          "predicted": 0.26167903246427354,
+          "actual": 0.25
+        },
+        {
+          "lower": 0.3,
+          "n": 129,
+          "predicted": 0.35324519828913137,
+          "actual": 0.3798449612403101
+        },
+        {
+          "lower": 0.4,
+          "n": 113,
+          "predicted": 0.456294912911455,
+          "actual": 0.4247787610619469
+        },
+        {
+          "lower": 0.5,
+          "n": 158,
+          "predicted": 0.5495895481162566,
+          "actual": 0.5632911392405063
+        },
+        {
+          "lower": 0.6,
+          "n": 225,
+          "predicted": 0.6449298798768038,
+          "actual": 0.6577777777777778
+        },
+        {
+          "lower": 0.7,
+          "n": 139,
+          "predicted": 0.759938086440028,
+          "actual": 0.7841726618705036
+        },
+        {
+          "lower": 0.8,
+          "n": 322,
+          "predicted": 0.8563378833149825,
+          "actual": 0.8695652173913043
+        },
+        {
+          "lower": 0.9,
+          "n": 820,
+          "predicted": 0.9695972705911929,
+          "actual": 0.9817073170731707
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.111258438386447,
+      "log_loss": 0.3477082103307872,
+      "accuracy": 0.8339140534262486,
+      "ece": 0.03134877141428898,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 342,
+          "predicted": 0.05956334400606846,
+          "actual": 0.04093567251461988
+        },
+        {
+          "lower": 0.1,
+          "n": 114,
+          "predicted": 0.1428441905798087,
+          "actual": 0.07894736842105263
+        },
+        {
+          "lower": 0.2,
+          "n": 236,
+          "predicted": 0.2459007592606795,
+          "actual": 0.2457627118644068
+        },
+        {
+          "lower": 0.3,
+          "n": 47,
+          "predicted": 0.37922403003754696,
+          "actual": 0.3829787234042553
+        },
+        {
+          "lower": 0.4,
+          "n": 23,
+          "predicted": 0.4285714285714286,
+          "actual": 0.30434782608695654
+        },
+        {
+          "lower": 0.5,
+          "n": 162,
+          "predicted": 0.5208215001534232,
+          "actual": 0.4444444444444444
+        },
+        {
+          "lower": 0.6,
+          "n": 293,
+          "predicted": 0.6573761630788452,
+          "actual": 0.5802047781569966
+        },
+        {
+          "lower": 0.7,
+          "n": 148,
+          "predicted": 0.788135593220339,
+          "actual": 0.7364864864864865
+        },
+        {
+          "lower": 0.8,
+          "n": 99,
+          "predicted": 0.8550724637681157,
+          "actual": 0.7676767676767676
+        },
+        {
+          "lower": 0.9,
+          "n": 1119,
+          "predicted": 0.9686972672380934,
+          "actual": 0.9571045576407506
+        }
+      ],
+      "interval_80_coverage": 0.8157181571815718
+    },
+    "mae_delta": -0.025217183136419852,
+    "brier_delta": 0.001546326842830903,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "points",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "points": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 4.557107818696445,
+      "rmse": 5.7513096110711155,
+      "r2": 0.5425657956624952
+    },
+    "challenger_metrics": {
+      "mae": 4.383040927636141,
+      "rmse": 5.659342306999184,
+      "r2": 0.557078189421853
+    },
+    "incumbent_probability": {
+      "brier": 0.1204697233449926,
+      "log_loss": 0.3733010211263883,
+      "accuracy": 0.8251996450754214,
+      "ece": 0.021398999075407456,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 489,
+          "predicted": 0.04661592436426916,
+          "actual": 0.03885480572597137
+        },
+        {
+          "lower": 0.1,
+          "n": 219,
+          "predicted": 0.14654884913138685,
+          "actual": 0.1506849315068493
+        },
+        {
+          "lower": 0.2,
+          "n": 254,
+          "predicted": 0.23658148836506637,
+          "actual": 0.2952755905511811
+        },
+        {
+          "lower": 0.3,
+          "n": 193,
+          "predicted": 0.35776278607246625,
+          "actual": 0.42487046632124353
+        },
+        {
+          "lower": 0.4,
+          "n": 86,
+          "predicted": 0.4156122077483859,
+          "actual": 0.37209302325581395
+        },
+        {
+          "lower": 0.5,
+          "n": 295,
+          "predicted": 0.528748381040569,
+          "actual": 0.5661016949152542
+        },
+        {
+          "lower": 0.6,
+          "n": 254,
+          "predicted": 0.6371487110483087,
+          "actual": 0.6299212598425197
+        },
+        {
+          "lower": 0.7,
+          "n": 260,
+          "predicted": 0.7532028604305964,
+          "actual": 0.7730769230769231
+        },
+        {
+          "lower": 0.8,
+          "n": 381,
+          "predicted": 0.8546173570621276,
+          "actual": 0.884514435695538
+        },
+        {
+          "lower": 0.9,
+          "n": 950,
+          "predicted": 0.9667018428807648,
+          "actual": 0.9736842105263158
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12007920404208218,
+      "log_loss": 0.3738844674778994,
+      "accuracy": 0.8249038745933156,
+      "ece": 0.01771906825750489,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 355,
+          "predicted": 0.015733395933918363,
+          "actual": 0.022535211267605635
+        },
+        {
+          "lower": 0.1,
+          "n": 269,
+          "predicted": 0.11868161781136369,
+          "actual": 0.09293680297397769
+        },
+        {
+          "lower": 0.2,
+          "n": 414,
+          "predicted": 0.2773254633249143,
+          "actual": 0.28743961352657005
+        },
+        {
+          "lower": 0.3,
+          "n": 20,
+          "predicted": 0.3928571428571429,
+          "actual": 0.35
+        },
+        {
+          "lower": 0.4,
+          "n": 144,
+          "predicted": 0.4240784735759151,
+          "actual": 0.4375
+        },
+        {
+          "lower": 0.5,
+          "n": 328,
+          "predicted": 0.5633106104200787,
+          "actual": 0.5457317073170732
+        },
+        {
+          "lower": 0.6,
+          "n": 99,
+          "predicted": 0.6989681763875316,
+          "actual": 0.6363636363636364
+        },
+        {
+          "lower": 0.7,
+          "n": 173,
+          "predicted": 0.7586750834707783,
+          "actual": 0.6589595375722543
+        },
+        {
+          "lower": 0.8,
+          "n": 546,
+          "predicted": 0.8396723974538718,
+          "actual": 0.8205128205128205
+        },
+        {
+          "lower": 0.9,
+          "n": 1033,
+          "predicted": 0.969104142141528,
+          "actual": 0.972894482090997
+        }
+      ],
+      "interval_80_coverage": 0.7888198757763976
+    },
+    "mae_delta": -0.17406689106030448,
+    "brier_delta": -0.0003905193029104248,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "rebounds",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "decay_90",
+    "components": {
+      "rebounds": "decay_90"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.764828715688827,
+      "rmse": 2.2840911148498706,
+      "r2": 0.46941501064148416
+    },
+    "challenger_metrics": {
+      "mae": 1.7828102743754572,
+      "rmse": 2.30949108860243,
+      "r2": 0.4575487776615623
+    },
+    "incumbent_probability": {
+      "brier": 0.12801980128002738,
+      "log_loss": 0.4025458042259122,
+      "accuracy": 0.816030760130139,
+      "ece": 0.03291186228833906,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 227,
+          "predicted": 0.03733806732252788,
+          "actual": 0.048458149779735685
+        },
+        {
+          "lower": 0.1,
+          "n": 341,
+          "predicted": 0.1466139728068191,
+          "actual": 0.15249266862170088
+        },
+        {
+          "lower": 0.2,
+          "n": 238,
+          "predicted": 0.2445861060481654,
+          "actual": 0.3067226890756303
+        },
+        {
+          "lower": 0.3,
+          "n": 223,
+          "predicted": 0.34249510616902595,
+          "actual": 0.38565022421524664
+        },
+        {
+          "lower": 0.4,
+          "n": 190,
+          "predicted": 0.44210460314825467,
+          "actual": 0.4789473684210526
+        },
+        {
+          "lower": 0.5,
+          "n": 229,
+          "predicted": 0.5346087980462313,
+          "actual": 0.5895196506550219
+        },
+        {
+          "lower": 0.6,
+          "n": 344,
+          "predicted": 0.6529652309163259,
+          "actual": 0.7005813953488372
+        },
+        {
+          "lower": 0.7,
+          "n": 374,
+          "predicted": 0.7708986021855141,
+          "actual": 0.8155080213903744
+        },
+        {
+          "lower": 0.8,
+          "n": 383,
+          "predicted": 0.8790057071146415,
+          "actual": 0.9295039164490861
+        },
+        {
+          "lower": 0.9,
+          "n": 832,
+          "predicted": 0.9683237906855395,
+          "actual": 0.9807692307692307
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.1289600127285521,
+      "log_loss": 0.4084612745111409,
+      "accuracy": 0.8133688257911861,
+      "ece": 0.0242808810726266,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 280,
+          "predicted": 0.05635444118150155,
+          "actual": 0.06785714285714285
+        },
+        {
+          "lower": 0.1,
+          "n": 168,
+          "predicted": 0.1524974600229702,
+          "actual": 0.11904761904761904
+        },
+        {
+          "lower": 0.2,
+          "n": 265,
+          "predicted": 0.22745335722567725,
+          "actual": 0.23018867924528302
+        },
+        {
+          "lower": 0.3,
+          "n": 361,
+          "predicted": 0.36222534117625316,
+          "actual": 0.37950138504155123
+        },
+        {
+          "lower": 0.4,
+          "n": 204,
+          "predicted": 0.4423076923076924,
+          "actual": 0.5392156862745098
+        },
+        {
+          "lower": 0.5,
+          "n": 87,
+          "predicted": 0.5294117647058825,
+          "actual": 0.632183908045977
+        },
+        {
+          "lower": 0.6,
+          "n": 343,
+          "predicted": 0.6412501353309832,
+          "actual": 0.6647230320699709
+        },
+        {
+          "lower": 0.7,
+          "n": 373,
+          "predicted": 0.7580993668358907,
+          "actual": 0.7962466487935657
+        },
+        {
+          "lower": 0.8,
+          "n": 362,
+          "predicted": 0.8669658537643419,
+          "actual": 0.8839779005524862
+        },
+        {
+          "lower": 0.9,
+          "n": 934,
+          "predicted": 0.9698684057236283,
+          "actual": 0.9796573875802997
+        }
+      ],
+      "interval_80_coverage": 0.8136645962732919
+    },
+    "mae_delta": 0.017981558686630317,
+    "brier_delta": 0.0009402114485247137,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "assists",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "role_usage",
+    "components": {
+      "assists": "role_usage"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.295178594086116,
+      "rmse": 1.6990034863093688,
+      "r2": 0.4570056924070144
+    },
+    "challenger_metrics": {
+      "mae": 1.279765298167458,
+      "rmse": 1.6731068455065259,
+      "r2": 0.4734324536737262
+    },
+    "incumbent_probability": {
+      "brier": 0.12309853846799804,
+      "log_loss": 0.37946410118873347,
+      "accuracy": 0.8222912353347136,
+      "ece": 0.01895118427832949,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 255,
+          "predicted": 0.03997964183852458,
+          "actual": 0.047058823529411764
+        },
+        {
+          "lower": 0.1,
+          "n": 203,
+          "predicted": 0.1383337642021352,
+          "actual": 0.15763546798029557
+        },
+        {
+          "lower": 0.2,
+          "n": 214,
+          "predicted": 0.25319929115686446,
+          "actual": 0.2616822429906542
+        },
+        {
+          "lower": 0.3,
+          "n": 148,
+          "predicted": 0.3625089922143135,
+          "actual": 0.3310810810810811
+        },
+        {
+          "lower": 0.4,
+          "n": 183,
+          "predicted": 0.4530884144373187,
+          "actual": 0.4426229508196721
+        },
+        {
+          "lower": 0.5,
+          "n": 116,
+          "predicted": 0.5581866059376885,
+          "actual": 0.5517241379310345
+        },
+        {
+          "lower": 0.6,
+          "n": 214,
+          "predicted": 0.6269844037181221,
+          "actual": 0.616822429906542
+        },
+        {
+          "lower": 0.7,
+          "n": 253,
+          "predicted": 0.7598160996297418,
+          "actual": 0.6837944664031621
+        },
+        {
+          "lower": 0.8,
+          "n": 263,
+          "predicted": 0.8505645309313933,
+          "actual": 0.8783269961977186
+        },
+        {
+          "lower": 0.9,
+          "n": 1049,
+          "predicted": 0.9736472089632594,
+          "actual": 0.9628217349857007
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12488783144703541,
+      "log_loss": 0.387523370658652,
+      "accuracy": 0.8229813664596274,
+      "ece": 0.02540784842813323,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 210,
+          "predicted": 0.05250593099868461,
+          "actual": 0.03333333333333333
+        },
+        {
+          "lower": 0.1,
+          "n": 109,
+          "predicted": 0.10625770231411748,
+          "actual": 0.12844036697247707
+        },
+        {
+          "lower": 0.2,
+          "n": 282,
+          "predicted": 0.2237035927146805,
+          "actual": 0.21631205673758866
+        },
+        {
+          "lower": 0.3,
+          "n": 55,
+          "predicted": 0.34698634698634684,
+          "actual": 0.3090909090909091
+        },
+        {
+          "lower": 0.4,
+          "n": 245,
+          "predicted": 0.4261189093523589,
+          "actual": 0.3224489795918367
+        },
+        {
+          "lower": 0.5,
+          "n": 194,
+          "predicted": 0.5472113248622017,
+          "actual": 0.5412371134020618
+        },
+        {
+          "lower": 0.6,
+          "n": 102,
+          "predicted": 0.6150126717353611,
+          "actual": 0.5784313725490197
+        },
+        {
+          "lower": 0.7,
+          "n": 446,
+          "predicted": 0.7617092881479866,
+          "actual": 0.7040358744394619
+        },
+        {
+          "lower": 0.8,
+          "n": 118,
+          "predicted": 0.8110236220472443,
+          "actual": 0.7711864406779662
+        },
+        {
+          "lower": 0.9,
+          "n": 1137,
+          "predicted": 0.9633303204136126,
+          "actual": 0.961301671064204
+        }
+      ],
+      "interval_80_coverage": 0.8074534161490683
+    },
+    "mae_delta": -0.015413295918657921,
+    "brier_delta": 0.0017892929790373768,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "threes",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "threes": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 0.8680448999913886,
+      "rmse": 1.176072128619588,
+      "r2": 0.37668992585491823
+    },
+    "challenger_metrics": {
+      "mae": 0.8595673262484292,
+      "rmse": 1.1826129700282155,
+      "r2": 0.36973744481866055
+    },
+    "incumbent_probability": {
+      "brier": 0.12136647630354007,
+      "log_loss": 0.37296364621021033,
+      "accuracy": 0.8245341614906833,
+      "ece": 0.02008250359384655,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 20,
+          "predicted": 0.0419003135280708,
+          "actual": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 137,
+          "predicted": 0.15012361287760523,
+          "actual": 0.13138686131386862
+        },
+        {
+          "lower": 0.2,
+          "n": 65,
+          "predicted": 0.2733715886010931,
+          "actual": 0.18461538461538463
+        },
+        {
+          "lower": 0.3,
+          "n": 152,
+          "predicted": 0.3549504452215402,
+          "actual": 0.27631578947368424
+        },
+        {
+          "lower": 0.4,
+          "n": 104,
+          "predicted": 0.45417009246343604,
+          "actual": 0.46153846153846156
+        },
+        {
+          "lower": 0.5,
+          "n": 97,
+          "predicted": 0.530462019617201,
+          "actual": 0.5051546391752577
+        },
+        {
+          "lower": 0.6,
+          "n": 226,
+          "predicted": 0.6778192065815154,
+          "actual": 0.6504424778761062
+        },
+        {
+          "lower": 0.7,
+          "n": 150,
+          "predicted": 0.7560262010937036,
+          "actual": 0.7266666666666667
+        },
+        {
+          "lower": 0.8,
+          "n": 170,
+          "predicted": 0.8674397746784273,
+          "actual": 0.8470588235294118
+        },
+        {
+          "lower": 0.9,
+          "n": 811,
+          "predicted": 0.9686857263350293,
+          "actual": 0.969173859432799
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.1252657278393154,
+      "log_loss": 0.3931621637683794,
+      "accuracy": 0.8234989648033126,
+      "ece": 0.030253421881406117,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 72,
+          "predicted": 0.08585858585858587,
+          "actual": 0.06944444444444445
+        },
+        {
+          "lower": 0.1,
+          "n": 58,
+          "predicted": 0.1090909090909091,
+          "actual": 0.10344827586206896
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "predicted": 0.2,
+          "actual": 0.36363636363636365
+        },
+        {
+          "lower": 0.3,
+          "n": 154,
+          "predicted": 0.333146770325158,
+          "actual": 0.2012987012987013
+        },
+        {
+          "lower": 0.4,
+          "n": 185,
+          "predicted": 0.42322127005053833,
+          "actual": 0.41081081081081083
+        },
+        {
+          "lower": 0.5,
+          "n": 72,
+          "predicted": 0.5665980929989551,
+          "actual": 0.4722222222222222
+        },
+        {
+          "lower": 0.6,
+          "n": 110,
+          "predicted": 0.6499108734402853,
+          "actual": 0.6
+        },
+        {
+          "lower": 0.7,
+          "n": 276,
+          "predicted": 0.7651821862348179,
+          "actual": 0.7427536231884058
+        },
+        {
+          "lower": 0.8,
+          "n": 142,
+          "predicted": 0.8731343283582086,
+          "actual": 0.8098591549295775
+        },
+        {
+          "lower": 0.9,
+          "n": 852,
+          "predicted": 0.960187049030904,
+          "actual": 0.954225352112676
+        }
+      ],
+      "interval_80_coverage": 0.8240165631469979
+    },
+    "mae_delta": -0.008477573742959321,
+    "brier_delta": 0.0038992515357753194,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "turnovers",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "season_2",
+    "components": {
+      "turnovers": "season_2"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 0.8800550342055876,
+      "rmse": 1.140919812082656,
+      "r2": 0.2711864447098594
+    },
+    "challenger_metrics": {
+      "mae": 0.8939847224420207,
+      "rmse": 1.1472540916652956,
+      "r2": 0.2630713712658165
+    },
+    "incumbent_probability": {
+      "brier": 0.12959498841683356,
+      "log_loss": 0.40974788175696414,
+      "accuracy": 0.8188405797101449,
+      "ece": 0.0317749672167786,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 31,
+          "predicted": 0.03669136931984938,
+          "actual": 0.06451612903225806
+        },
+        {
+          "lower": 0.1,
+          "n": 140,
+          "predicted": 0.14662831359024545,
+          "actual": 0.17857142857142858
+        },
+        {
+          "lower": 0.2,
+          "n": 115,
+          "predicted": 0.2713769932076568,
+          "actual": 0.34782608695652173
+        },
+        {
+          "lower": 0.3,
+          "n": 97,
+          "predicted": 0.35646991724629895,
+          "actual": 0.41237113402061853
+        },
+        {
+          "lower": 0.4,
+          "n": 69,
+          "predicted": 0.42664418212478916,
+          "actual": 0.391304347826087
+        },
+        {
+          "lower": 0.5,
+          "n": 169,
+          "predicted": 0.5264209632123129,
+          "actual": 0.6331360946745562
+        },
+        {
+          "lower": 0.6,
+          "n": 143,
+          "predicted": 0.6383654942236447,
+          "actual": 0.6433566433566433
+        },
+        {
+          "lower": 0.7,
+          "n": 194,
+          "predicted": 0.7253016290767252,
+          "actual": 0.7577319587628866
+        },
+        {
+          "lower": 0.8,
+          "n": 263,
+          "predicted": 0.8351987950517739,
+          "actual": 0.8783269961977186
+        },
+        {
+          "lower": 0.9,
+          "n": 711,
+          "predicted": 0.9619981318763848,
+          "actual": 0.9662447257383966
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.13180566364976798,
+      "log_loss": 0.41764978182409435,
+      "accuracy": 0.8183229813664596,
+      "ece": 0.0367291069377538,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 56,
+          "predicted": 0.05073008915654869,
+          "actual": 0.125
+        },
+        {
+          "lower": 0.1,
+          "n": 73,
+          "predicted": 0.12658227848101267,
+          "actual": 0.1506849315068493
+        },
+        {
+          "lower": 0.2,
+          "n": 60,
+          "predicted": 0.21527777777777768,
+          "actual": 0.25
+        },
+        {
+          "lower": 0.3,
+          "n": 209,
+          "predicted": 0.3600553699858565,
+          "actual": 0.3875598086124402
+        },
+        {
+          "lower": 0.4,
+          "n": 67,
+          "predicted": 0.44962018551742555,
+          "actual": 0.40298507462686567
+        },
+        {
+          "lower": 0.5,
+          "n": 289,
+          "predicted": 0.5548222927739925,
+          "actual": 0.657439446366782
+        },
+        {
+          "lower": 0.6,
+          "n": 115,
+          "predicted": 0.6666666666666667,
+          "actual": 0.7391304347826086
+        },
+        {
+          "lower": 0.7,
+          "n": 36,
+          "predicted": 0.750838122605364,
+          "actual": 0.6944444444444444
+        },
+        {
+          "lower": 0.8,
+          "n": 425,
+          "predicted": 0.8506554275470255,
+          "actual": 0.8752941176470588
+        },
+        {
+          "lower": 0.9,
+          "n": 602,
+          "predicted": 0.9777315715310755,
+          "actual": 0.9717607973421927
+        }
+      ],
+      "interval_80_coverage": 0.7846790890269151
+    },
+    "mae_delta": 0.013929688236433035,
+    "brier_delta": 0.002210675232934417,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "fgm",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "fgm": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.6771237733233337,
+      "rmse": 2.1280931823544913,
+      "r2": 0.49708791261308405
+    },
+    "challenger_metrics": {
+      "mae": 1.6364013083309248,
+      "rmse": 2.080687518542154,
+      "r2": 0.5192442169930593
+    },
+    "incumbent_probability": {
+      "brier": 0.1206448266854858,
+      "log_loss": 0.3750639992130905,
+      "accuracy": 0.8240165631469979,
+      "ece": 0.027223780450192758,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 290,
+          "predicted": 0.048521304480290815,
+          "actual": 0.05172413793103448
+        },
+        {
+          "lower": 0.1,
+          "n": 305,
+          "predicted": 0.15404911548108027,
+          "actual": 0.1540983606557377
+        },
+        {
+          "lower": 0.2,
+          "n": 187,
+          "predicted": 0.2632450772751892,
+          "actual": 0.29411764705882354
+        },
+        {
+          "lower": 0.3,
+          "n": 95,
+          "predicted": 0.3201587272466529,
+          "actual": 0.3894736842105263
+        },
+        {
+          "lower": 0.4,
+          "n": 315,
+          "predicted": 0.44200600202956536,
+          "actual": 0.49523809523809526
+        },
+        {
+          "lower": 0.5,
+          "n": 218,
+          "predicted": 0.5577594035431417,
+          "actual": 0.6146788990825688
+        },
+        {
+          "lower": 0.6,
+          "n": 358,
+          "predicted": 0.6817473600208883,
+          "actual": 0.7262569832402235
+        },
+        {
+          "lower": 0.7,
+          "n": 263,
+          "predicted": 0.7829133538107078,
+          "actual": 0.8060836501901141
+        },
+        {
+          "lower": 0.8,
+          "n": 405,
+          "predicted": 0.868835672281212,
+          "actual": 0.9135802469135802
+        },
+        {
+          "lower": 0.9,
+          "n": 944,
+          "predicted": 0.9730769877253063,
+          "actual": 0.9830508474576272
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.1194010140397403,
+      "log_loss": 0.3688456876588154,
+      "accuracy": 0.8281573498964804,
+      "ece": 0.01750885311608219,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 302,
+          "predicted": 0.04372838754776165,
+          "actual": 0.04966887417218543
+        },
+        {
+          "lower": 0.1,
+          "n": 231,
+          "predicted": 0.14876992108735773,
+          "actual": 0.12554112554112554
+        },
+        {
+          "lower": 0.2,
+          "n": 8,
+          "predicted": 0.2456454918032787,
+          "actual": 0.25
+        },
+        {
+          "lower": 0.3,
+          "n": 278,
+          "predicted": 0.3171581626116967,
+          "actual": 0.29856115107913667
+        },
+        {
+          "lower": 0.4,
+          "n": 241,
+          "predicted": 0.483955252956188,
+          "actual": 0.44813278008298757
+        },
+        {
+          "lower": 0.5,
+          "n": 112,
+          "predicted": 0.5145631067961165,
+          "actual": 0.625
+        },
+        {
+          "lower": 0.6,
+          "n": 421,
+          "predicted": 0.6629063104209388,
+          "actual": 0.6389548693586699
+        },
+        {
+          "lower": 0.7,
+          "n": 55,
+          "predicted": 0.765957446808511,
+          "actual": 0.8181818181818182
+        },
+        {
+          "lower": 0.8,
+          "n": 674,
+          "predicted": 0.8663580065596291,
+          "actual": 0.8486646884272997
+        },
+        {
+          "lower": 0.9,
+          "n": 1024,
+          "predicted": 0.9824712823760944,
+          "actual": 0.9833984375
+        }
+      ],
+      "interval_80_coverage": 0.8281573498964804
+    },
+    "mae_delta": -0.04072246499240895,
+    "brier_delta": -0.0012438126457455095,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "fga",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "decay_90",
+    "components": {
+      "fga": "decay_90"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 2.555198775517539,
+      "rmse": 3.294487989081384,
+      "r2": 0.6451626924847917
+    },
+    "challenger_metrics": {
+      "mae": 2.5229503546935415,
+      "rmse": 3.2434765571667716,
+      "r2": 0.6560661313738267
+    },
+    "incumbent_probability": {
+      "brier": 0.09676434258491547,
+      "log_loss": 0.3152538664916714,
+      "accuracy": 0.8671990535344573,
+      "ece": 0.01808615897049552,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 598,
+          "predicted": 0.038140837395578414,
+          "actual": 0.03511705685618729
+        },
+        {
+          "lower": 0.1,
+          "n": 171,
+          "predicted": 0.15716356534096315,
+          "actual": 0.14619883040935672
+        },
+        {
+          "lower": 0.2,
+          "n": 194,
+          "predicted": 0.24670354406266604,
+          "actual": 0.23711340206185566
+        },
+        {
+          "lower": 0.3,
+          "n": 153,
+          "predicted": 0.342473794159081,
+          "actual": 0.35947712418300654
+        },
+        {
+          "lower": 0.4,
+          "n": 156,
+          "predicted": 0.46476818543940457,
+          "actual": 0.46794871794871795
+        },
+        {
+          "lower": 0.5,
+          "n": 150,
+          "predicted": 0.5547065846434268,
+          "actual": 0.6266666666666667
+        },
+        {
+          "lower": 0.6,
+          "n": 197,
+          "predicted": 0.6528396753074795,
+          "actual": 0.7106598984771574
+        },
+        {
+          "lower": 0.7,
+          "n": 278,
+          "predicted": 0.7431187091418152,
+          "actual": 0.7949640287769785
+        },
+        {
+          "lower": 0.8,
+          "n": 309,
+          "predicted": 0.862813035951804,
+          "actual": 0.889967637540453
+        },
+        {
+          "lower": 0.9,
+          "n": 1175,
+          "predicted": 0.9723237566700139,
+          "actual": 0.9787234042553191
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.09749824255291281,
+      "log_loss": 0.315833265957358,
+      "accuracy": 0.8645371191955042,
+      "ece": 0.01978471720098966,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 457,
+          "predicted": 0.01235079679007707,
+          "actual": 0.024070021881838075
+        },
+        {
+          "lower": 0.1,
+          "n": 382,
+          "predicted": 0.15805844236607244,
+          "actual": 0.14136125654450263
+        },
+        {
+          "lower": 0.2,
+          "n": 145,
+          "predicted": 0.28264739722209675,
+          "actual": 0.22758620689655173
+        },
+        {
+          "lower": 0.3,
+          "n": 125,
+          "predicted": 0.3883423423423425,
+          "actual": 0.408
+        },
+        {
+          "lower": 0.4,
+          "n": 60,
+          "predicted": 0.49056603773584906,
+          "actual": 0.4
+        },
+        {
+          "lower": 0.5,
+          "n": 127,
+          "predicted": 0.5434881976007107,
+          "actual": 0.48031496062992124
+        },
+        {
+          "lower": 0.6,
+          "n": 356,
+          "predicted": 0.6741094773716144,
+          "actual": 0.7050561797752809
+        },
+        {
+          "lower": 0.8,
+          "n": 286,
+          "predicted": 0.858550540368722,
+          "actual": 0.8111888111888111
+        },
+        {
+          "lower": 0.9,
+          "n": 1405,
+          "predicted": 0.961781071714762,
+          "actual": 0.9665480427046264
+        }
+      ],
+      "interval_80_coverage": 0.8012422360248447
+    },
+    "mae_delta": -0.03224842082399748,
+    "brier_delta": 0.0007338999679973451,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "minutes",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "minutes",
+    "components": {
+      "minutes": "minutes"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "pred_minutes",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 4.560270725269534,
+      "rmse": 5.942863986985626,
+      "r2": 0.6268751686534025
+    },
+    "challenger_metrics": {
+      "mae": 4.509828521773704,
+      "rmse": 5.842435209642844,
+      "r2": 0.6393795254901598
+    },
+    "incumbent_probability": {
+      "brier": 0.09751036928258498,
+      "log_loss": 0.31211280180982043,
+      "accuracy": 0.8618751848565513,
+      "ece": 0.015633614685461542,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 523,
+          "predicted": 0.025667445038036574,
+          "actual": 0.03441682600382409
+        },
+        {
+          "lower": 0.1,
+          "n": 239,
+          "predicted": 0.14297967869189487,
+          "actual": 0.1799163179916318
+        },
+        {
+          "lower": 0.2,
+          "n": 166,
+          "predicted": 0.2435284860834752,
+          "actual": 0.24096385542168675
+        },
+        {
+          "lower": 0.3,
+          "n": 167,
+          "predicted": 0.35374387199044344,
+          "actual": 0.3772455089820359
+        },
+        {
+          "lower": 0.4,
+          "n": 59,
+          "predicted": 0.4247646005515045,
+          "actual": 0.5084745762711864
+        },
+        {
+          "lower": 0.5,
+          "n": 260,
+          "predicted": 0.5690253765213045,
+          "actual": 0.5384615384615384
+        },
+        {
+          "lower": 0.6,
+          "n": 134,
+          "predicted": 0.6589110286132789,
+          "actual": 0.7164179104477612
+        },
+        {
+          "lower": 0.7,
+          "n": 162,
+          "predicted": 0.7631926316330023,
+          "actual": 0.7777777777777778
+        },
+        {
+          "lower": 0.8,
+          "n": 324,
+          "predicted": 0.8395027678438417,
+          "actual": 0.8765432098765432
+        },
+        {
+          "lower": 0.9,
+          "n": 1347,
+          "predicted": 0.9709371487576253,
+          "actual": 0.9710467706013363
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.09758447519702684,
+      "log_loss": 0.31793477755661237,
+      "accuracy": 0.8627624963028689,
+      "ece": 0.019561792738759503,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 519,
+          "predicted": 0.016062618681762533,
+          "actual": 0.038535645472061654
+        },
+        {
+          "lower": 0.1,
+          "n": 234,
+          "predicted": 0.13743293743293744,
+          "actual": 0.1581196581196581
+        },
+        {
+          "lower": 0.2,
+          "n": 117,
+          "predicted": 0.2892825692825695,
+          "actual": 0.21367521367521367
+        },
+        {
+          "lower": 0.4,
+          "n": 221,
+          "predicted": 0.425067770943027,
+          "actual": 0.3574660633484163
+        },
+        {
+          "lower": 0.5,
+          "n": 32,
+          "predicted": 0.5151515151515151,
+          "actual": 0.46875
+        },
+        {
+          "lower": 0.6,
+          "n": 281,
+          "predicted": 0.629761993202088,
+          "actual": 0.5907473309608541
+        },
+        {
+          "lower": 0.7,
+          "n": 126,
+          "predicted": 0.7511381290104696,
+          "actual": 0.6587301587301587
+        },
+        {
+          "lower": 0.8,
+          "n": 340,
+          "predicted": 0.8350186559964855,
+          "actual": 0.8323529411764706
+        },
+        {
+          "lower": 0.9,
+          "n": 1474,
+          "predicted": 0.9673341070906777,
+          "actual": 0.9667571234735414
+        }
+      ],
+      "interval_80_coverage": 0.8115942028985508
+    },
+    "mae_delta": -0.050442203495830285,
+    "brier_delta": 7.410591444186043e-05,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "fg3a",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "season_4",
+    "components": {
+      "fg3a": "season_4"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.440890762939137,
+      "rmse": 1.9920701018331715,
+      "r2": 0.5752011925187102
+    },
+    "challenger_metrics": {
+      "mae": 1.4275081790147486,
+      "rmse": 1.9803992097887237,
+      "r2": 0.5801641283143804
+    },
+    "incumbent_probability": {
+      "brier": 0.1076814826229886,
+      "log_loss": 0.3516709799383715,
+      "accuracy": 0.8512274475007394,
+      "ece": 0.011945507201859504,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 581,
+          "predicted": 0.039422130462584346,
+          "actual": 0.03614457831325301
+        },
+        {
+          "lower": 0.1,
+          "n": 268,
+          "predicted": 0.1543484285850352,
+          "actual": 0.12686567164179105
+        },
+        {
+          "lower": 0.2,
+          "n": 200,
+          "predicted": 0.24052972286354618,
+          "actual": 0.195
+        },
+        {
+          "lower": 0.3,
+          "n": 250,
+          "predicted": 0.35232815077353324,
+          "actual": 0.356
+        },
+        {
+          "lower": 0.4,
+          "n": 117,
+          "predicted": 0.4462190496376173,
+          "actual": 0.42735042735042733
+        },
+        {
+          "lower": 0.5,
+          "n": 126,
+          "predicted": 0.5428125836194726,
+          "actual": 0.5396825396825397
+        },
+        {
+          "lower": 0.6,
+          "n": 43,
+          "predicted": 0.6297199673856481,
+          "actual": 0.7674418604651163
+        },
+        {
+          "lower": 0.7,
+          "n": 368,
+          "predicted": 0.74917441749733,
+          "actual": 0.7663043478260869
+        },
+        {
+          "lower": 0.8,
+          "n": 328,
+          "predicted": 0.8640651722006181,
+          "actual": 0.875
+        },
+        {
+          "lower": 0.9,
+          "n": 1006,
+          "predicted": 0.964533078841592,
+          "actual": 0.967196819085487
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10632287983198084,
+      "log_loss": 0.34985440978478516,
+      "accuracy": 0.8527062999112689,
+      "ece": 0.009880144261077549,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 610,
+          "predicted": 0.04175162768641411,
+          "actual": 0.040983606557377046
+        },
+        {
+          "lower": 0.1,
+          "n": 359,
+          "predicted": 0.16190002301422918,
+          "actual": 0.13370473537604458
+        },
+        {
+          "lower": 0.2,
+          "n": 58,
+          "predicted": 0.2923390521488024,
+          "actual": 0.15517241379310345
+        },
+        {
+          "lower": 0.3,
+          "n": 209,
+          "predicted": 0.35188230524578745,
+          "actual": 0.3444976076555024
+        },
+        {
+          "lower": 0.4,
+          "n": 183,
+          "predicted": 0.45086705202312144,
+          "actual": 0.4262295081967213
+        },
+        {
+          "lower": 0.5,
+          "n": 27,
+          "predicted": 0.5625,
+          "actual": 0.48148148148148145
+        },
+        {
+          "lower": 0.6,
+          "n": 139,
+          "predicted": 0.6495726495726496,
+          "actual": 0.6402877697841727
+        },
+        {
+          "lower": 0.7,
+          "n": 258,
+          "predicted": 0.7051590483827853,
+          "actual": 0.7170542635658915
+        },
+        {
+          "lower": 0.8,
+          "n": 362,
+          "predicted": 0.8516795919036986,
+          "actual": 0.8535911602209945
+        },
+        {
+          "lower": 0.9,
+          "n": 1111,
+          "predicted": 0.9616855286085056,
+          "actual": 0.963096309630963
+        }
+      ],
+      "interval_80_coverage": 0.8033126293995859
+    },
+    "mae_delta": -0.013382583924388403,
+    "brier_delta": -0.0013586027910077597,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "fta",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "rolling",
+    "components": {
+      "fta": "rolling"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.6400605668948758,
+      "rmse": 2.1741706391330227,
+      "r2": 0.41628195674542046
+    },
+    "challenger_metrics": {
+      "mae": 1.6245639079819443,
+      "rmse": 2.1720854201747146,
+      "r2": 0.4174010926747116
+    },
+    "incumbent_probability": {
+      "brier": 0.13792963777620248,
+      "log_loss": 0.4266312615656547,
+      "accuracy": 0.7987577639751553,
+      "ece": 0.01780252446964794,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 77,
+          "predicted": 0.04388796329820301,
+          "actual": 0.07792207792207792
+        },
+        {
+          "lower": 0.1,
+          "n": 83,
+          "predicted": 0.14082775870932546,
+          "actual": 0.10843373493975904
+        },
+        {
+          "lower": 0.2,
+          "n": 236,
+          "predicted": 0.2566088359446777,
+          "actual": 0.2542372881355932
+        },
+        {
+          "lower": 0.3,
+          "n": 162,
+          "predicted": 0.36261331774842753,
+          "actual": 0.38271604938271603
+        },
+        {
+          "lower": 0.4,
+          "n": 113,
+          "predicted": 0.4580682115719999,
+          "actual": 0.4778761061946903
+        },
+        {
+          "lower": 0.5,
+          "n": 129,
+          "predicted": 0.5577303100100965,
+          "actual": 0.5968992248062015
+        },
+        {
+          "lower": 0.6,
+          "n": 401,
+          "predicted": 0.6267373930545418,
+          "actual": 0.6483790523690773
+        },
+        {
+          "lower": 0.7,
+          "n": 194,
+          "predicted": 0.7590193146527827,
+          "actual": 0.7989690721649485
+        },
+        {
+          "lower": 0.8,
+          "n": 371,
+          "predicted": 0.8652589244729898,
+          "actual": 0.8679245283018868
+        },
+        {
+          "lower": 0.9,
+          "n": 649,
+          "predicted": 0.9643160885616064,
+          "actual": 0.9784283513097073
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.13700802930094064,
+      "log_loss": 0.4198373156020046,
+      "accuracy": 0.8008281573498964,
+      "ece": 0.019145657912731078,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 123,
+          "predicted": 0.04464285714285712,
+          "actual": 0.056910569105691054
+        },
+        {
+          "lower": 0.1,
+          "n": 57,
+          "predicted": 0.11320754716981132,
+          "actual": 0.10526315789473684
+        },
+        {
+          "lower": 0.2,
+          "n": 16,
+          "predicted": 0.25,
+          "actual": 0.125
+        },
+        {
+          "lower": 0.3,
+          "n": 249,
+          "predicted": 0.31672256725749387,
+          "actual": 0.2931726907630522
+        },
+        {
+          "lower": 0.4,
+          "n": 245,
+          "predicted": 0.46850393700787396,
+          "actual": 0.4489795918367347
+        },
+        {
+          "lower": 0.5,
+          "n": 90,
+          "predicted": 0.5714285714285712,
+          "actual": 0.5777777777777777
+        },
+        {
+          "lower": 0.6,
+          "n": 405,
+          "predicted": 0.643827210913165,
+          "actual": 0.654320987654321
+        },
+        {
+          "lower": 0.7,
+          "n": 207,
+          "predicted": 0.7287296178906711,
+          "actual": 0.7971014492753623
+        },
+        {
+          "lower": 0.8,
+          "n": 313,
+          "predicted": 0.8515487825440465,
+          "actual": 0.8626198083067093
+        },
+        {
+          "lower": 0.9,
+          "n": 710,
+          "predicted": 0.9588901225730263,
+          "actual": 0.971830985915493
+        }
+      ],
+      "interval_80_coverage": 0.8012422360248447
+    },
+    "mae_delta": -0.015496658912931505,
+    "brier_delta": -0.0009216084752618481,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "ftm",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "structural_chain",
+    "components": {
+      "ftm": "structural_chain"
+    },
+    "features": [
+      "structural_chain"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 1.3751171820518413,
+      "rmse": 1.9231115659813673,
+      "r2": 0.37736521873119144
+    },
+    "challenger_metrics": {
+      "mae": 1.2987213182436352,
+      "rmse": 1.905329833058332,
+      "r2": 0.3888261657403759
+    },
+    "incumbent_probability": {
+      "brier": 0.1411464176674825,
+      "log_loss": 0.4432404411124141,
+      "accuracy": 0.7962732919254658,
+      "ece": 0.016390971968387947,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 54,
+          "predicted": 0.05263172709551657,
+          "actual": 0.12962962962962962
+        },
+        {
+          "lower": 0.1,
+          "n": 55,
+          "predicted": 0.1364744688287933,
+          "actual": 0.09090909090909091
+        },
+        {
+          "lower": 0.2,
+          "n": 153,
+          "predicted": 0.24045228724905943,
+          "actual": 0.22875816993464052
+        },
+        {
+          "lower": 0.3,
+          "n": 169,
+          "predicted": 0.35597221223801645,
+          "actual": 0.33136094674556216
+        },
+        {
+          "lower": 0.4,
+          "n": 121,
+          "predicted": 0.45172590853311123,
+          "actual": 0.5041322314049587
+        },
+        {
+          "lower": 0.5,
+          "n": 207,
+          "predicted": 0.5332913055587649,
+          "actual": 0.5700483091787439
+        },
+        {
+          "lower": 0.6,
+          "n": 206,
+          "predicted": 0.6180498917239697,
+          "actual": 0.6601941747572816
+        },
+        {
+          "lower": 0.7,
+          "n": 330,
+          "predicted": 0.7466800345693277,
+          "actual": 0.7545454545454545
+        },
+        {
+          "lower": 0.8,
+          "n": 458,
+          "predicted": 0.8565760454277892,
+          "actual": 0.8602620087336245
+        },
+        {
+          "lower": 0.9,
+          "n": 662,
+          "predicted": 0.9638313656435263,
+          "actual": 0.9637462235649547
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.1382850384478006,
+      "log_loss": 0.4335468244988858,
+      "accuracy": 0.8049689440993789,
+      "ece": 0.02346780488422836,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 67,
+          "predicted": 0.05084745762711863,
+          "actual": 0.029850746268656716
+        },
+        {
+          "lower": 0.1,
+          "n": 110,
+          "predicted": 0.15602357889747925,
+          "actual": 0.11818181818181818
+        },
+        {
+          "lower": 0.2,
+          "n": 13,
+          "predicted": 0.20000000000000004,
+          "actual": 0.15384615384615385
+        },
+        {
+          "lower": 0.3,
+          "n": 251,
+          "predicted": 0.3696313167281379,
+          "actual": 0.36254980079681276
+        },
+        {
+          "lower": 0.4,
+          "n": 114,
+          "predicted": 0.4787683494450411,
+          "actual": 0.41228070175438597
+        },
+        {
+          "lower": 0.5,
+          "n": 100,
+          "predicted": 0.5664999999999998,
+          "actual": 0.5
+        },
+        {
+          "lower": 0.6,
+          "n": 335,
+          "predicted": 0.637857316682377,
+          "actual": 0.6746268656716418
+        },
+        {
+          "lower": 0.7,
+          "n": 342,
+          "predicted": 0.732919254658385,
+          "actual": 0.7923976608187134
+        },
+        {
+          "lower": 0.8,
+          "n": 461,
+          "predicted": 0.8535418960868033,
+          "actual": 0.8568329718004338
+        },
+        {
+          "lower": 0.9,
+          "n": 622,
+          "predicted": 0.9673284189743491,
+          "actual": 0.9678456591639871
+        }
+      ],
+      "interval_80_coverage": 0.7639751552795031
+    },
+    "mae_delta": -0.07639586380820607,
+    "brier_delta": -0.0028613792196819088,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "pra",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "rebounds": "decay_90",
+      "assists": "role_usage"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 5.798350046611327,
+      "rmse": 7.1947877994073925,
+      "r2": 0.6013568159916232
+    },
+    "challenger_metrics": {
+      "mae": 5.686399670089367,
+      "rmse": 7.1234759312383025,
+      "r2": 0.6092200379575252
+    },
+    "incumbent_probability": {
+      "brier": 0.10813128553836392,
+      "log_loss": 0.3398617121472236,
+      "accuracy": 0.8414670215912452,
+      "ece": 0.02290141601078931,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 588,
+          "predicted": 0.03871840956231823,
+          "actual": 0.0391156462585034
+        },
+        {
+          "lower": 0.1,
+          "n": 236,
+          "predicted": 0.1605812596447307,
+          "actual": 0.1694915254237288
+        },
+        {
+          "lower": 0.2,
+          "n": 182,
+          "predicted": 0.25109922381970795,
+          "actual": 0.29120879120879123
+        },
+        {
+          "lower": 0.3,
+          "n": 123,
+          "predicted": 0.33696874235857316,
+          "actual": 0.42276422764227645
+        },
+        {
+          "lower": 0.4,
+          "n": 254,
+          "predicted": 0.4474508449092895,
+          "actual": 0.484251968503937
+        },
+        {
+          "lower": 0.5,
+          "n": 119,
+          "predicted": 0.5516425054295042,
+          "actual": 0.5630252100840336
+        },
+        {
+          "lower": 0.6,
+          "n": 292,
+          "predicted": 0.6459650016667156,
+          "actual": 0.702054794520548
+        },
+        {
+          "lower": 0.7,
+          "n": 149,
+          "predicted": 0.7539072254720436,
+          "actual": 0.7248322147651006
+        },
+        {
+          "lower": 0.8,
+          "n": 404,
+          "predicted": 0.8480810657731913,
+          "actual": 0.8836633663366337
+        },
+        {
+          "lower": 0.9,
+          "n": 1034,
+          "predicted": 0.9715156374338918,
+          "actual": 0.9825918762088974
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.10723337138999993,
+      "log_loss": 0.3369415040668442,
+      "accuracy": 0.8453120378586217,
+      "ece": 0.01267424321300411,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 516,
+          "predicted": 0.03960884134356866,
+          "actual": 0.025193798449612403
+        },
+        {
+          "lower": 0.1,
+          "n": 243,
+          "predicted": 0.1662285490327818,
+          "actual": 0.13991769547325103
+        },
+        {
+          "lower": 0.2,
+          "n": 240,
+          "predicted": 0.26006472491909377,
+          "actual": 0.2875
+        },
+        {
+          "lower": 0.3,
+          "n": 118,
+          "predicted": 0.37179005789339853,
+          "actual": 0.3813559322033898
+        },
+        {
+          "lower": 0.4,
+          "n": 105,
+          "predicted": 0.4507206504332115,
+          "actual": 0.4095238095238095
+        },
+        {
+          "lower": 0.5,
+          "n": 274,
+          "predicted": 0.54735932377717,
+          "actual": 0.5474452554744526
+        },
+        {
+          "lower": 0.6,
+          "n": 164,
+          "predicted": 0.6579762689518787,
+          "actual": 0.676829268292683
+        },
+        {
+          "lower": 0.7,
+          "n": 305,
+          "predicted": 0.7306957396682047,
+          "actual": 0.7213114754098361
+        },
+        {
+          "lower": 0.8,
+          "n": 173,
+          "predicted": 0.8433734939759037,
+          "actual": 0.861271676300578
+        },
+        {
+          "lower": 0.9,
+          "n": 1243,
+          "predicted": 0.9670901158861485,
+          "actual": 0.9734513274336283
+        }
+      ],
+      "interval_80_coverage": 0.7846790890269151
+    },
+    "mae_delta": -0.11195037652196049,
+    "brier_delta": -0.0008979141483639874,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "pr",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "rebounds": "decay_90"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 5.337920423269727,
+      "rmse": 6.647709462256308,
+      "r2": 0.569811114660697
+    },
+    "challenger_metrics": {
+      "mae": 5.164244204447013,
+      "rmse": 6.5518634579119395,
+      "r2": 0.5821265286904264
+    },
+    "incumbent_probability": {
+      "brier": 0.11463156584537532,
+      "log_loss": 0.3598061261655705,
+      "accuracy": 0.8349600709849158,
+      "ece": 0.024827919712622715,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 511,
+          "predicted": 0.041324856913425356,
+          "actual": 0.043052837573385516
+        },
+        {
+          "lower": 0.1,
+          "n": 258,
+          "predicted": 0.14787996302262607,
+          "actual": 0.16279069767441862
+        },
+        {
+          "lower": 0.2,
+          "n": 184,
+          "predicted": 0.2566586521165147,
+          "actual": 0.32608695652173914
+        },
+        {
+          "lower": 0.3,
+          "n": 171,
+          "predicted": 0.35901451154245345,
+          "actual": 0.4152046783625731
+        },
+        {
+          "lower": 0.4,
+          "n": 208,
+          "predicted": 0.45424713889207236,
+          "actual": 0.49038461538461536
+        },
+        {
+          "lower": 0.5,
+          "n": 147,
+          "predicted": 0.561846218694018,
+          "actual": 0.6598639455782312
+        },
+        {
+          "lower": 0.6,
+          "n": 290,
+          "predicted": 0.6538357117337872,
+          "actual": 0.6862068965517242
+        },
+        {
+          "lower": 0.7,
+          "n": 165,
+          "predicted": 0.741608816776738,
+          "actual": 0.7212121212121212
+        },
+        {
+          "lower": 0.8,
+          "n": 422,
+          "predicted": 0.8516961989885493,
+          "actual": 0.8767772511848341
+        },
+        {
+          "lower": 0.9,
+          "n": 1025,
+          "predicted": 0.9672513180492199,
+          "actual": 0.9785365853658536
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11368401840411856,
+      "log_loss": 0.3570674042312355,
+      "accuracy": 0.8367346938775511,
+      "ece": 0.011364176218394216,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 410,
+          "predicted": 0.034898921395994445,
+          "actual": 0.03170731707317073
+        },
+        {
+          "lower": 0.1,
+          "n": 242,
+          "predicted": 0.1531475561097624,
+          "actual": 0.11570247933884298
+        },
+        {
+          "lower": 0.2,
+          "n": 285,
+          "predicted": 0.2506329549363605,
+          "actual": 0.2771929824561403
+        },
+        {
+          "lower": 0.3,
+          "n": 178,
+          "predicted": 0.397163120567376,
+          "actual": 0.398876404494382
+        },
+        {
+          "lower": 0.4,
+          "n": 123,
+          "predicted": 0.4848051934837246,
+          "actual": 0.45528455284552843
+        },
+        {
+          "lower": 0.5,
+          "n": 144,
+          "predicted": 0.5503875968992248,
+          "actual": 0.5277777777777778
+        },
+        {
+          "lower": 0.6,
+          "n": 260,
+          "predicted": 0.6667315855763398,
+          "actual": 0.6807692307692308
+        },
+        {
+          "lower": 0.7,
+          "n": 297,
+          "predicted": 0.7469406074317413,
+          "actual": 0.7205387205387206
+        },
+        {
+          "lower": 0.8,
+          "n": 240,
+          "predicted": 0.8632219685965278,
+          "actual": 0.8625
+        },
+        {
+          "lower": 0.9,
+          "n": 1202,
+          "predicted": 0.967033138362068,
+          "actual": 0.9683860232945092
+        }
+      ],
+      "interval_80_coverage": 0.782608695652174
+    },
+    "mae_delta": -0.1736762188227141,
+    "brier_delta": -0.0009475474412567603,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "pa",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "points": "structural_chain",
+      "assists": "role_usage"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "structural_chain",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 4.977607782136779,
+      "rmse": 6.229503856821026,
+      "r2": 0.5915441486272397
+    },
+    "challenger_metrics": {
+      "mae": 4.837028371765965,
+      "rmse": 6.160402857192502,
+      "r2": 0.6005555134092995
+    },
+    "incumbent_probability": {
+      "brier": 0.1137322110976078,
+      "log_loss": 0.35883735386683313,
+      "accuracy": 0.8331854480922803,
+      "ece": 0.017383176505422294,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 573,
+          "predicted": 0.04018903814901056,
+          "actual": 0.027923211169284468
+        },
+        {
+          "lower": 0.1,
+          "n": 199,
+          "predicted": 0.15459588761965726,
+          "actual": 0.1407035175879397
+        },
+        {
+          "lower": 0.2,
+          "n": 253,
+          "predicted": 0.25593707614170585,
+          "actual": 0.31620553359683795
+        },
+        {
+          "lower": 0.3,
+          "n": 208,
+          "predicted": 0.3675134696537841,
+          "actual": 0.4230769230769231
+        },
+        {
+          "lower": 0.4,
+          "n": 73,
+          "predicted": 0.4736549533452451,
+          "actual": 0.4657534246575342
+        },
+        {
+          "lower": 0.5,
+          "n": 238,
+          "predicted": 0.5318975917980647,
+          "actual": 0.5462184873949579
+        },
+        {
+          "lower": 0.6,
+          "n": 218,
+          "predicted": 0.628611449712367,
+          "actual": 0.6467889908256881
+        },
+        {
+          "lower": 0.7,
+          "n": 343,
+          "predicted": 0.7702590490153175,
+          "actual": 0.7871720116618076
+        },
+        {
+          "lower": 0.8,
+          "n": 303,
+          "predicted": 0.8672982186713484,
+          "actual": 0.8646864686468647
+        },
+        {
+          "lower": 0.9,
+          "n": 973,
+          "predicted": 0.9726268180196871,
+          "actual": 0.9804727646454265
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.11346779519138059,
+      "log_loss": 0.35283022760124877,
+      "accuracy": 0.8352558414670216,
+      "ece": 0.021926408648560748,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 467,
+          "predicted": 0.04312980116266564,
+          "actual": 0.027837259100642397
+        },
+        {
+          "lower": 0.1,
+          "n": 213,
+          "predicted": 0.1201923076923077,
+          "actual": 0.06572769953051644
+        },
+        {
+          "lower": 0.2,
+          "n": 295,
+          "predicted": 0.24852515717137044,
+          "actual": 0.2576271186440678
+        },
+        {
+          "lower": 0.3,
+          "n": 78,
+          "predicted": 0.3614457831325302,
+          "actual": 0.3717948717948718
+        },
+        {
+          "lower": 0.4,
+          "n": 206,
+          "predicted": 0.42781790477242704,
+          "actual": 0.4223300970873786
+        },
+        {
+          "lower": 0.6,
+          "n": 373,
+          "predicted": 0.6133641395359808,
+          "actual": 0.5710455764075067
+        },
+        {
+          "lower": 0.7,
+          "n": 210,
+          "predicted": 0.7267515895246988,
+          "actual": 0.6714285714285714
+        },
+        {
+          "lower": 0.8,
+          "n": 370,
+          "predicted": 0.8585420585420586,
+          "actual": 0.8162162162162162
+        },
+        {
+          "lower": 0.9,
+          "n": 1169,
+          "predicted": 0.9715180440705389,
+          "actual": 0.9649272882805817
+        }
+      ],
+      "interval_80_coverage": 0.7743271221532091
+    },
+    "mae_delta": -0.14057941037081445,
+    "brier_delta": -0.00026441590622720834,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  },
+  {
+    "fold": "current",
+    "target": "ra",
+    "incumbent_version": "props_v1_20261112",
+    "challenger": "sum_of_components",
+    "components": {
+      "rebounds": "decay_90",
+      "assists": "role_usage"
+    },
+    "features": [
+      "assists_last10",
+      "assists_last20",
+      "assists_last3",
+      "assists_last5",
+      "assists_median20",
+      "assists_season",
+      "assists_std20",
+      "back_to_back",
+      "fg3a_last10",
+      "fg3a_last20",
+      "fg3a_last3",
+      "fg3a_last5",
+      "fg3a_median20",
+      "fg3a_season",
+      "fg3a_std20",
+      "fga_last10",
+      "fga_last20",
+      "fga_last3",
+      "fga_last5",
+      "fga_median20",
+      "fga_season",
+      "fga_std20",
+      "fgm_last10",
+      "fgm_last20",
+      "fgm_last3",
+      "fgm_last5",
+      "fgm_median20",
+      "fgm_season",
+      "fgm_std20",
+      "fta_last10",
+      "fta_last20",
+      "fta_last3",
+      "fta_last5",
+      "fta_median20",
+      "fta_season",
+      "fta_std20",
+      "ftm_last10",
+      "ftm_last20",
+      "ftm_last3",
+      "ftm_last5",
+      "ftm_median20",
+      "ftm_season",
+      "ftm_std20",
+      "history_games",
+      "is_home",
+      "minutes_cv",
+      "minutes_last10",
+      "minutes_last20",
+      "minutes_last3",
+      "minutes_last5",
+      "minutes_median20",
+      "minutes_season",
+      "minutes_std20",
+      "minutes_trend",
+      "passes_last10",
+      "passes_last20",
+      "passes_last3",
+      "passes_last5",
+      "passes_median20",
+      "passes_season",
+      "passes_std20",
+      "points_last10",
+      "points_last20",
+      "points_last3",
+      "points_last5",
+      "points_median20",
+      "points_season",
+      "points_std20",
+      "possessions_last10",
+      "possessions_last20",
+      "possessions_last3",
+      "possessions_last5",
+      "possessions_median20",
+      "possessions_season",
+      "possessions_std20",
+      "postseason",
+      "rebounds_last10",
+      "rebounds_last20",
+      "rebounds_last3",
+      "rebounds_last5",
+      "rebounds_median20",
+      "rebounds_season",
+      "rebounds_std20",
+      "rest_days",
+      "three_in_four",
+      "threes_last10",
+      "threes_last20",
+      "threes_last3",
+      "threes_last5",
+      "threes_median20",
+      "threes_season",
+      "threes_std20",
+      "touches_last10",
+      "touches_last20",
+      "touches_last3",
+      "touches_last5",
+      "touches_median20",
+      "touches_season",
+      "touches_std20",
+      "turnovers_last10",
+      "turnovers_last20",
+      "turnovers_last3",
+      "turnovers_last5",
+      "turnovers_median20",
+      "turnovers_season",
+      "turnovers_std20",
+      "usage_percentage_last10",
+      "usage_percentage_last20",
+      "usage_percentage_last3",
+      "usage_percentage_last5",
+      "usage_percentage_median20",
+      "usage_percentage_season",
+      "usage_percentage_std20",
+      "usage_trend"
+    ],
+    "rows": 483,
+    "dates": 3,
+    "incumbent": {
+      "mae": 2.463269933627094,
+      "rmse": 3.153959319903774,
+      "r2": 0.491889115333624
+    },
+    "challenger_metrics": {
+      "mae": 2.472066633102559,
+      "rmse": 3.16664209558165,
+      "r2": 0.4877944440885713
+    },
+    "incumbent_probability": {
+      "brier": 0.12114953959850899,
+      "log_loss": 0.37852626635045394,
+      "accuracy": 0.8281573498964804,
+      "ece": 0.025019925043165657,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 416,
+          "predicted": 0.04914125449766364,
+          "actual": 0.04807692307692308
+        },
+        {
+          "lower": 0.1,
+          "n": 230,
+          "predicted": 0.1507785199234831,
+          "actual": 0.20869565217391303
+        },
+        {
+          "lower": 0.2,
+          "n": 166,
+          "predicted": 0.26034321092714513,
+          "actual": 0.3192771084337349
+        },
+        {
+          "lower": 0.3,
+          "n": 247,
+          "predicted": 0.3531017148761564,
+          "actual": 0.3562753036437247
+        },
+        {
+          "lower": 0.4,
+          "n": 152,
+          "predicted": 0.4531412465681406,
+          "actual": 0.47368421052631576
+        },
+        {
+          "lower": 0.5,
+          "n": 185,
+          "predicted": 0.5495602530933873,
+          "actual": 0.5675675675675675
+        },
+        {
+          "lower": 0.6,
+          "n": 350,
+          "predicted": 0.6443652678360796,
+          "actual": 0.7085714285714285
+        },
+        {
+          "lower": 0.7,
+          "n": 227,
+          "predicted": 0.7569651897674055,
+          "actual": 0.7797356828193832
+        },
+        {
+          "lower": 0.8,
+          "n": 420,
+          "predicted": 0.8519700214581415,
+          "actual": 0.8976190476190476
+        },
+        {
+          "lower": 0.9,
+          "n": 988,
+          "predicted": 0.9676171781340939,
+          "actual": 0.9746963562753036
+        }
+      ]
+    },
+    "challenger_probability": {
+      "brier": 0.12207546884786341,
+      "log_loss": 0.3906016024595943,
+      "accuracy": 0.8260869565217391,
+      "ece": 0.01943377066217773,
+      "buckets": [
+        {
+          "lower": 0.0,
+          "n": 354,
+          "predicted": 0.04275311323476379,
+          "actual": 0.05367231638418079
+        },
+        {
+          "lower": 0.1,
+          "n": 128,
+          "predicted": 0.1689189189189189,
+          "actual": 0.1015625
+        },
+        {
+          "lower": 0.2,
+          "n": 293,
+          "predicted": 0.23798713645062772,
+          "actual": 0.25597269624573377
+        },
+        {
+          "lower": 0.3,
+          "n": 137,
+          "predicted": 0.3369846698313851,
+          "actual": 0.3357664233576642
+        },
+        {
+          "lower": 0.4,
+          "n": 266,
+          "predicted": 0.4546673006627241,
+          "actual": 0.4323308270676692
+        },
+        {
+          "lower": 0.5,
+          "n": 187,
+          "predicted": 0.5472063433523879,
+          "actual": 0.5240641711229946
+        },
+        {
+          "lower": 0.6,
+          "n": 11,
+          "predicted": 0.669437566324726,
+          "actual": 0.7272727272727273
+        },
+        {
+          "lower": 0.7,
+          "n": 568,
+          "predicted": 0.7438524979784208,
+          "actual": 0.7676056338028169
+        },
+        {
+          "lower": 0.8,
+          "n": 314,
+          "predicted": 0.8648096790906042,
+          "actual": 0.8980891719745223
+        },
+        {
+          "lower": 0.9,
+          "n": 1009,
+          "predicted": 0.959430056077279,
+          "actual": 0.9722497522299306
+        }
+      ],
+      "interval_80_coverage": 0.8198757763975155
+    },
+    "mae_delta": 0.008796699475465353,
+    "brier_delta": 0.000925929249354418,
+    "status": "EXPERIMENTAL",
+    "promote": false,
+    "reason": "Short retrospective test blocks; no automatic promotion; require prospective evidence"
+  }
+]
